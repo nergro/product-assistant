@@ -1,4 +1,7 @@
+import { readFile } from "node:fs/promises";
 import { z } from "zod";
+
+export const CATALOGUE_FILE = "data/products.json";
 
 export const CATEGORIES = [
   "paint",
@@ -71,6 +74,11 @@ export const productSchema = productDraftSchema.extend({
 });
 
 export type Product = z.infer<typeof productSchema>;
+
+/** Reads and validates the generated catalogue file – it's input from outside the code, so it's checked first. */
+export async function readCatalogue(): Promise<Product[]> {
+  return z.array(productSchema).parse(JSON.parse(await readFile(CATALOGUE_FILE, "utf8")));
+}
 
 /**
  * The text we embed for a product: everything that describes what it is and what it's for.

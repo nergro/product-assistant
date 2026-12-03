@@ -10,6 +10,8 @@ const envSchema = z.object({
   DATABASE_URL: z.url(),
   OLLAMA_URL: z.url(),
   EMBEDDING_MODEL: z.string().min(1),
+  // vector = search by meaning only; hybrid = meaning + keywords, merged with reciprocal rank fusion
+  SEARCH_MODE: z.enum(["vector", "hybrid"]),
 });
 
 export const env = envSchema.parse(process.env);

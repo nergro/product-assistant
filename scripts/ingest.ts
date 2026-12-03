@@ -1,23 +1,22 @@
 // Phase 2: load data/products.json into Postgres with an embedding per product.
 // Re-runnable: it replaces everything in the table each time.
 // Usage: npm run ingest
-import { readFile } from "node:fs/promises";
-import { z } from "zod";
 import { initSchema, pool } from "../src/db";
-import { embed } from "../src/embeddings";
-import { buildContent, productSchema } from "../src/product";
+import { EMBEDDING_MODELS, embed } from "../src/embeddings";
+import { buildContent, readCatalogue } from "../src/product";
 
-const INPUT_FILE = "data/products.json";
-
-// The file is input from outside this script, so validate it before trusting it.
-const products = z.array(productSchema).parse(JSON.parse(await readFile(INPUT_FILE, "utf8")));
+const products = await readCatalogue();
 const contents = products.map(buildContent);
 
 // Embed first, before touching the database: this is the slow part,
 // and we don't want to hold the table locked while Ollama works.
-const started = Date.now();
-const embeddings = await embed(contents, "document");
-console.error(`Embedded ${products.length} products in ${Date.now() - started} ms`);
+// Every supported model gets its own column, so switching EMBEDDING_MODEL in .env needs no re-ingest.
+const vectorColumns: { column: string; vectors: number[][] }[] = [];
+for (const [model, { column }] of Object.entries(EMBEDDING_MODELS)) {
+  const started = Date.now();
+  vectorColumns.push({ column, vectors: await embed(contents, "document", model) });
+  console.error(`Embedded ${products.length} products with ${model} in ${Date.now() - started} ms`);
+}
 
 await initSchema();
 
@@ -29,9 +28,13 @@ try {
 
   for (const [i, product] of products.entries()) {
     await client.query(
+      // The vector column names come from our own EMBEDDING_MODELS constant, never from user input,
+      // so putting them into the SQL text is safe. The values still go in as $n parameters.
       `INSERT INTO products
-         (id, name, category, price_eur, description, specs, stock, coverage_m2_per_unit, content, embedding)
-       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10)`,
+         (id, name, category, price_eur, description, specs, stock, coverage_m2_per_unit, content,
+          ${vectorColumns.map((v) => v.column).join(", ")})
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9,
+          ${vectorColumns.map((_, j) => `$${10 + j}`).join(", ")})`,
       [
         product.id,
         product.name,
@@ -44,7 +47,7 @@ try {
         product.coverage_m2_per_unit,
         contents[i],
         // pgvector accepts the text form "[0.1,0.2,...]", which is exactly what JSON.stringify produces.
-        JSON.stringify(embeddings[i]),
+        ...vectorColumns.map((v) => JSON.stringify(v.vectors[i])),
       ],
     );
   }

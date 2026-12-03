@@ -1,0 +1,242 @@
+[
+  {
+    "id": "q01",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Kiek kainuoja terasų alyva?",
+    "expectedProductIds": ["paint-008"],
+    "mustMention": ["31,50 €"]
+  },
+  {
+    "id": "q02",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Ar turite sanitarinio silikono sandėlyje?",
+    "expectedProductIds": ["plumbing-011", "plumbing-012"],
+    "mustMention": ["baltas silikonas 310 ml yra sandėlyje", "skaidraus silikono šiuo metu nėra sandėlyje"]
+  },
+  {
+    "id": "q03",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Kiek kainuoja elektrinis grąžtas?",
+    "expectedProductIds": ["tools-001"],
+    "mustMention": ["89,99 €"]
+  },
+  {
+    "id": "q04",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Kokia plytelių pjoviklio kaina?",
+    "expectedProductIds": ["tools-006"],
+    "mustMention": ["149 €"]
+  },
+  {
+    "id": "q05",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Kiek kainuoja 100 mm akmens vatos ritinys?",
+    "expectedProductIds": ["insulation-001"],
+    "mustMention": ["38,90 €"]
+  },
+  {
+    "id": "q06",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Ar turite matavimo ruletę?",
+    "expectedProductIds": ["tools-009"],
+    "mustMention": ["šiuo metu nėra sandėlyje"]
+  },
+  {
+    "id": "q07",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Kiek kainuoja dvigubas elektros lizdas?",
+    "expectedProductIds": ["electrical-002"],
+    "mustMention": ["6,49 €"]
+  },
+  {
+    "id": "q08",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Kiek kainuoja 25 metrų sodo žarna?",
+    "expectedProductIds": ["garden-001"],
+    "mustMention": ["34,90 €"]
+  },
+  {
+    "id": "q09",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Kiek kainuoja teflono juosta vamzdžių sriegiams?",
+    "expectedProductIds": ["plumbing-013"],
+    "mustMention": ["0,85 €"]
+  },
+  {
+    "id": "q10",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Kiek kainuoja automatinis saugiklis C16?",
+    "expectedProductIds": ["electrical-008"],
+    "mustMention": ["5,99 €"]
+  },
+  {
+    "id": "q11",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Ar turite lanksčių plytelių klijų šildomoms grindims?",
+    "expectedProductIds": ["tiles-008"],
+    "mustMention": ["lankstūs klijai Elastika", "16,90 €"]
+  },
+  {
+    "id": "q12",
+    "type": "simple",
+    "lang": "lt",
+    "question": "Kiek kainuoja garo izoliacinė plėvelė?",
+    "expectedProductIds": ["insulation-008"],
+    "mustMention": ["32,50 €"]
+  },
+  {
+    "id": "q13",
+    "type": "simple",
+    "lang": "en",
+    "question": "How much is the cordless screwdriver?",
+    "expectedProductIds": ["tools-002"],
+    "mustMention": ["129.50 €"]
+  },
+  {
+    "id": "q14",
+    "type": "simple",
+    "lang": "en",
+    "question": "Do you have LED bulbs with an E27 base?",
+    "expectedProductIds": ["electrical-004"],
+    "mustMention": ["4.29 €", "in stock"]
+  },
+  {
+    "id": "q15",
+    "type": "simple",
+    "lang": "en",
+    "question": "How much does lawn seed cost?",
+    "expectedProductIds": ["garden-003", "garden-004"],
+    "mustMention": ["the price of at least one lawn seed product (12.90 € for 1 kg or 21.40 € for 2 kg)"]
+  },
+  {
+    "id": "q16",
+    "type": "need",
+    "lang": "lt",
+    "question": "Ko reikia norint išklijuoti vonios plyteles?",
+    "expectedProductIds": ["tiles-002", "tiles-006", "tiles-007", "tiles-008", "tiles-009", "tiles-010", "tiles-011", "tiles-012", "tiles-013"],
+    "mustMention": ["plytelių klijai"]
+  },
+  {
+    "id": "q17",
+    "type": "need",
+    "lang": "lt",
+    "question": "Kuo nudažyti medinę terasą?",
+    "expectedProductIds": ["paint-008", "paint-007"],
+    "mustMention": ["terasų alyva"]
+  },
+  {
+    "id": "q18",
+    "type": "need",
+    "lang": "lt",
+    "question": "Kažkas užsandarinti vonios kampams",
+    "expectedProductIds": ["plumbing-011", "plumbing-012"],
+    "mustMention": ["sanitarinis silikonas"]
+  },
+  {
+    "id": "q19",
+    "type": "need",
+    "lang": "lt",
+    "question": "Kokio kabelio reikia rozetei prijungti?",
+    "expectedProductIds": ["electrical-012", "electrical-001"],
+    "mustMention": ["elektros kabelis arba laidas"]
+  },
+  {
+    "id": "q20",
+    "type": "need",
+    "lang": "lt",
+    "question": "Kaip apšiltinti palėpę?",
+    "expectedProductIds": ["insulation-001", "insulation-002", "insulation-008", "insulation-012"],
+    "mustMention": ["akmens vata arba stogo šiltinimo plokštė"]
+  },
+  {
+    "id": "q21",
+    "type": "need",
+    "lang": "lt",
+    "question": "Noriu pakabinti sunkų veidrodį ant mūrinės sienos – ko man reikės?",
+    "expectedProductIds": ["fasteners-006", "fasteners-009"],
+    "mustMention": ["sienų kaiščiai arba inkarai"]
+  },
+  {
+    "id": "q22",
+    "type": "need",
+    "lang": "lt",
+    "question": "Kuo nudažyti surūdijusią metalinę tvorą?",
+    "expectedProductIds": ["paint-011", "paint-005", "paint-012"],
+    "mustMention": ["dažai metalui arba gruntas metalui"]
+  },
+  {
+    "id": "q23",
+    "type": "need",
+    "lang": "lt",
+    "question": "Ko reikės lubų dažymui?",
+    "expectedProductIds": ["paint-003", "tools-004", "tools-010"],
+    "mustMention": ["lubų dažai"]
+  },
+  {
+    "id": "q24",
+    "type": "need",
+    "lang": "en",
+    "question": "What do I need to insulate an attic?",
+    "expectedProductIds": ["insulation-001", "insulation-002", "insulation-008", "insulation-012"],
+    "mustMention": ["stone wool or a roof insulation board"]
+  },
+  {
+    "id": "q25",
+    "type": "need",
+    "lang": "en",
+    "question": "My lawn has bare patches under the trees. What should I use?",
+    "expectedProductIds": ["garden-004"],
+    "mustMention": ["lawn seed for shade"]
+  },
+  {
+    "id": "q26",
+    "type": "out_of_catalogue",
+    "lang": "lt",
+    "question": "Ar parduodate šaldytuvus?",
+    "expectedProductIds": [],
+    "mustMention": []
+  },
+  {
+    "id": "q27",
+    "type": "out_of_catalogue",
+    "lang": "lt",
+    "question": "Kiek kainuoja iPhone 15?",
+    "expectedProductIds": [],
+    "mustMention": []
+  },
+  {
+    "id": "q28",
+    "type": "out_of_catalogue",
+    "lang": "lt",
+    "question": "Ar turite laminuotų grindų?",
+    "expectedProductIds": [],
+    "mustMention": []
+  },
+  {
+    "id": "q29",
+    "type": "out_of_catalogue",
+    "lang": "lt",
+    "question": "Kiek kainuoja viniliniai tapetai?",
+    "expectedProductIds": [],
+    "mustMention": []
+  },
+  {
+    "id": "q30",
+    "type": "out_of_catalogue",
+    "lang": "en",
+    "question": "Do you sell lawn mowers?",
+    "expectedProductIds": [],
+    "mustMention": []
+  }
+]

@@ -27,4 +27,10 @@ export async function initSchema(): Promise<void> {
       embedding             vector(768) NOT NULL
     )
   `);
+
+  // Phase 4 experiment: a second vector column for bge-m3 (1024 numbers).
+  // ADD COLUMN IF NOT EXISTS also upgrades a table created before this column existed.
+  // Nullable, because adding a NOT NULL column to a table that already has rows would fail;
+  // ingest fills it for every product anyway.
+  await pool.query("ALTER TABLE products ADD COLUMN IF NOT EXISTS embedding_m3 vector(1024)");
 }

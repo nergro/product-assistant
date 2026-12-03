@@ -5,6 +5,7 @@ import { z } from "zod";
 import { models } from "../src/config";
 import { callStructured } from "../src/llm";
 import {
+  CATALOGUE_FILE,
   CATEGORIES,
   CATEGORY_CONTENTS,
   CATEGORY_LABELS_LT,
@@ -14,7 +15,6 @@ import {
 } from "../src/product";
 
 const TOTAL_PRODUCTS = 100;
-const OUTPUT_FILE = "data/products.json";
 const EXTRA_PER_BATCH = 3;
 
 const SYSTEM_PROMPT = `You create realistic catalogue data for a Lithuanian home-improvement store.
@@ -81,6 +81,6 @@ for (const [category, count] of batchSizes(TOTAL_PRODUCTS, CATEGORIES)) {
 }
 
 await mkdir("data", { recursive: true });
-await writeFile(OUTPUT_FILE, JSON.stringify(catalogue, null, 2) + "\n");
+await writeFile(CATALOGUE_FILE, JSON.stringify(catalogue, null, 2) + "\n");
 
-console.error(`\nSaved ${catalogue.length} products to ${OUTPUT_FILE}. Total cost: $${totalCost.toFixed(4)}`);
+console.error(`\nSaved ${catalogue.length} products to ${CATALOGUE_FILE}. Total cost: $${totalCost.toFixed(4)}`);
