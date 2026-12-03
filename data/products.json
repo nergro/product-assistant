@@ -1,0 +1,2746 @@
+[
+  {
+    "id": "paint-001",
+    "name": "Vidaus dažai Sienų Balta 10 l",
+    "category": "paint",
+    "price_eur": 39.9,
+    "description": "Matiniai vidaus sienų dažai, skirti gyvenamųjų kambarių, koridorių ir miegamųjų sienoms bei lubų paviršiams. Jie suteikia vienodą, švelnią dangą ir slepia nedidelius paviršiaus nelygumus. Dažai yra atsparūs plovimui, todėl juos lengva valyti drėgna šluoste. Tinka naudoti ant gipso kartono, betono ir glaistyto tinko.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "10 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "10 l"
+      },
+      {
+        "name": "Blizgesys",
+        "value": "Matinis"
+      }
+    ],
+    "stock": 85,
+    "coverage_m2_per_unit": 100
+  },
+  {
+    "id": "paint-002",
+    "name": "Lateksiniai dažai Baltas Plus 5 l",
+    "category": "paint",
+    "price_eur": 24.5,
+    "description": "Lateksiniai vidaus dažai, skirti sienoms gyvenamuosiuose ir biuro patalpose. Jie greitai džiūsta, todėl dažymo darbai atliekami sparčiau. Dažų danga yra atspari drėgmei ir lengvai atnaujinama. Tinka dažyti tinkuotas, glaistytas ir dažytas sienas.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "9 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "5 l"
+      },
+      {
+        "name": "Džiūvimo laikas",
+        "value": "2 val."
+      }
+    ],
+    "stock": 120,
+    "coverage_m2_per_unit": 45
+  },
+  {
+    "id": "paint-003",
+    "name": "Lubų dažai Balta Nebrangi 10 l",
+    "category": "paint",
+    "price_eur": 29.9,
+    "description": "Labai matiniai lubų dažai, skirti lubų paviršiams dažyti sausose patalpose. Dažai sudaro baltą, nespindinčią dangą, todėl lubos atrodo vienodai ir be šviesos atspindžių. Jie padengia gerai ir nesilaiko purvo. Tinka naudoti ant gipso kartono ir tinkuotų lubų.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "8 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "10 l"
+      },
+      {
+        "name": "Blizgesys",
+        "value": "Labai matinis"
+      }
+    ],
+    "stock": 60,
+    "coverage_m2_per_unit": 80
+  },
+  {
+    "id": "paint-004",
+    "name": "Universalus gruntas Sienoms 10 l",
+    "category": "paint",
+    "price_eur": 34,
+    "description": "Universalus gruntas, skirtas paruošti mineralinius paviršius prieš dažymą. Jis sustiprina tinką ir sumažina dažų sunaudojimą. Gruntas gerai sukimba su betonu, tinku ir gipso plokštėmis. Naudokite jį prieš dažydami vidaus ar išorės sienas.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "8 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "10 l"
+      },
+      {
+        "name": "Paskirtis",
+        "value": "Vidaus ir lauko darbams"
+      }
+    ],
+    "stock": 45,
+    "coverage_m2_per_unit": 80
+  },
+  {
+    "id": "paint-005",
+    "name": "Gruntas Metalui Pilkas 1 l",
+    "category": "paint",
+    "price_eur": 9.8,
+    "description": "Antikorozinis gruntas, skirtas metaliniams paviršiams apsaugoti nuo rūdijimo. Jis puikiai sukimba su plienu, geležimi ir aliuminiu. Gruntas tinka naudoti prieš dažant metalinius vartus, turėklus ir stogo elementus. Pilka spalva leidžia lengviau uždengti tamsesnius dažus.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "7 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "1 l"
+      },
+      {
+        "name": "Spalva",
+        "value": "Pilka"
+      }
+    ],
+    "stock": 70,
+    "coverage_m2_per_unit": 7
+  },
+  {
+    "id": "paint-006",
+    "name": "Fasadų dažai Akrilo Smėlio 10 l",
+    "category": "paint",
+    "price_eur": 65,
+    "description": "Akriliniai fasadų dažai, skirti namų išorinėms sienoms dažyti. Jie atsparūs saulės spinduliams, lietui ir temperatūros svyravimams. Dažų danga išlieka tvirta ir nesitrupa per daugelį metų. Tinka tinkuotoms, betoninėms ir mūrinėms fasado sienoms.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "8 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "10 l"
+      },
+      {
+        "name": "Spalva",
+        "value": "Smėlio"
+      }
+    ],
+    "stock": 40,
+    "coverage_m2_per_unit": 80
+  },
+  {
+    "id": "paint-007",
+    "name": "Medienos impregnantas Ąžuolas 5 l",
+    "category": "paint",
+    "price_eur": 27.9,
+    "description": "Dekoratyvinis medienos impregnantas, skirtas medienos paviršiams apsaugoti ir nudažyti. Jis paryškina natūralų medienos raštą ir apsaugo nuo puvimo bei pelėsio. Impregnantas tinka lauko tvoroms, pavėsinėms ir sienų apdailai. Prieš naudojimą paviršių reikia nuvalyti ir nušlifuoti.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "10 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "5 l"
+      },
+      {
+        "name": "Atspalvis",
+        "value": "Ąžuolo"
+      }
+    ],
+    "stock": 55,
+    "coverage_m2_per_unit": 50
+  },
+  {
+    "id": "paint-008",
+    "name": "Terasų alyva Tikmedžio 2,5 l",
+    "category": "paint",
+    "price_eur": 31.5,
+    "description": "Natūrali terasų alyva, skirta medinių terasų, suoliukų ir lentų priežiūrai. Ji maitina medieną, išryškina spalvą ir apsaugo nuo vandens bei UV spindulių. Alyva įsigeria giliai ir nesudaro plėvelės, todėl mediena kvėpuoja. Tinka naudoti ant eglės, maumedžio ir egzotinių medžių.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "10 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "2,5 l"
+      },
+      {
+        "name": "Atspalvis",
+        "value": "Tikmedžio"
+      }
+    ],
+    "stock": 38,
+    "coverage_m2_per_unit": 25
+  },
+  {
+    "id": "paint-009",
+    "name": "Poliuretaninis lakas Blizgus 0,75 l",
+    "category": "paint",
+    "price_eur": 18.9,
+    "description": "Blizgus poliuretaninis lakas, skirtas medinių grindų, baldų ir durų apsaugai. Jis sudaro tvirtą, atsparią įbrėžimams plėvelę. Lakas tinka naudoti tiek viduje, tiek ant laiptų pakopų. Prieš lakavimą paviršių būtina nušlifuoti ir nuvalyti dulkes.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "12 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "0,75 l"
+      },
+      {
+        "name": "Blizgesys",
+        "value": "Blizgus"
+      }
+    ],
+    "stock": 0,
+    "coverage_m2_per_unit": 9
+  },
+  {
+    "id": "paint-010",
+    "name": "Vandens pagrindo lakas Matinis 2,5 l",
+    "category": "paint",
+    "price_eur": 22.4,
+    "description": "Matinis lakas ant vandens pagrindo, skirtas medienai apsaugoti patalpose. Jis neturi stipraus kvapo ir greitai džiūsta, todėl tinka vaikų kambariams. Lakas nepagelsta laikui bėgant ir išlaiko natūralų medienos atspalvį. Tinka naudoti ant lentynų, stalų ir sienų apdailos lentelių.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "12 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "2,5 l"
+      },
+      {
+        "name": "Blizgesys",
+        "value": "Matinis"
+      }
+    ],
+    "stock": 90,
+    "coverage_m2_per_unit": 30
+  },
+  {
+    "id": "paint-011",
+    "name": "Rūdžių stabdžiai Juoda 0,75 l",
+    "category": "paint",
+    "price_eur": 13.9,
+    "description": "Metaliniai dažai, skirti dažyti geležies ir plieno paviršius lauke bei viduje. Jie sustabdo rūdijimo procesą ir sudaro tvirtą, blizgią dangą. Dažai tinka vartams, tvoros grotelėms ir metalinėms konstrukcijoms. Prieš dažymą paviršius reikia nuvalyti nuo rūdžių.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "6 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "0,75 l"
+      },
+      {
+        "name": "Spalva",
+        "value": "Juoda"
+      }
+    ],
+    "stock": 110,
+    "coverage_m2_per_unit": 4.5
+  },
+  {
+    "id": "paint-012",
+    "name": "Emaliniai metalo dažai Raudona 2,5 l",
+    "category": "paint",
+    "price_eur": 19.9,
+    "description": "Emaliniai metalo dažai, skirti metaliniams paviršiams dažyti lauke ir patalpose. Jie formuoja tvirtą, atsparią drėgmei ir saulei dangą. Dažai tinka stogo elementams, turėklams ir vartams. Naudokite juos ant gruntuoto metalo paviršiaus.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "8 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "2,5 l"
+      },
+      {
+        "name": "Spalva",
+        "value": "Raudona"
+      }
+    ],
+    "stock": 66,
+    "coverage_m2_per_unit": 20
+  },
+  {
+    "id": "paint-013",
+    "name": "Virtuvės ir vonios dažai Perlo 2,5 l",
+    "category": "paint",
+    "price_eur": 21.9,
+    "description": "Pusiau blizgantys dažai, skirti drėgnoms patalpoms, tokioms kaip virtuvė ir vonia. Dažų paviršius atsparus plovimui ir kasdieniam valymui. Jie sudaro švelnų perlamutrinį blizgesį ir neskleidžia stipraus kvapo. Tinka dažyti gipso kartono ir glaistytas sienas.",
+    "specs": [
+      {
+        "name": "Sąnaudos",
+        "value": "9 m²/l"
+      },
+      {
+        "name": "Talpa",
+        "value": "2,5 l"
+      },
+      {
+        "name": "Blizgesys",
+        "value": "Pusiau blizgus"
+      }
+    ],
+    "stock": 75,
+    "coverage_m2_per_unit": 22.5
+  },
+  {
+    "id": "tiles-001",
+    "name": "Grindų plytelės Akmens Pilka 60 x 60 cm",
+    "category": "tiles",
+    "price_eur": 24.9,
+    "description": "Matinės pilkos grindų plytelės su akmens imitacija, tinkamos svetainėms, koridoriams ir virtuvėms. Jų paviršius yra atsparus nubrozdinimui ir lengvai valomas. Plytelės turi tolygų raštą, todėl patalpa atrodo švari ir moderni. Montuojant rekomenduojama naudoti lankstius plytelių klijus.",
+    "specs": [
+      {
+        "name": "Dydis",
+        "value": "60 x 60 cm"
+      },
+      {
+        "name": "Storis",
+        "value": "9 mm"
+      },
+      {
+        "name": "Dėžutėje",
+        "value": "1,44 m²"
+      },
+      {
+        "name": "Paviršius",
+        "value": "Matinis"
+      }
+    ],
+    "stock": 85,
+    "coverage_m2_per_unit": 1.44
+  },
+  {
+    "id": "tiles-002",
+    "name": "Sienų plytelės Baltos Blizgios 25 x 40 cm",
+    "category": "tiles",
+    "price_eur": 17.5,
+    "description": "Blizgios baltos sienų plytelės skirtos vonios kambario ir virtuvės darbo zonos apdailai. Paviršius yra lengvai valomas ir nesugeria drėgmės. Plytelės lengva pjauti ir montuoti, todėl jos tinka ir pradedantiesiems. Dėžutėje yra pakankamai plytelių vienam sienos plotui apdailinti.",
+    "specs": [
+      {
+        "name": "Dydis",
+        "value": "25 x 40 cm"
+      },
+      {
+        "name": "Storis",
+        "value": "7 mm"
+      },
+      {
+        "name": "Dėžutėje",
+        "value": "1,20 m²"
+      },
+      {
+        "name": "Paviršius",
+        "value": "Blizgus"
+      }
+    ],
+    "stock": 120,
+    "coverage_m2_per_unit": 1.2
+  },
+  {
+    "id": "tiles-003",
+    "name": "Grindų plytelės Ąžuolas Medienos 20 x 120 cm",
+    "category": "tiles",
+    "price_eur": 31.9,
+    "description": "Ilgos plytelės imituojančios ąžuolo medienos lentas suteikia patalpai natūralios šilumos. Jos skirtos naudoti svetainėse, miegamuosiuose ir koridoriuose su šildoma grindų sistema. Paviršius yra matinis ir atsparus įbrėžimams. Plytelės montuojamos su nedideliais siūlių tarpais.",
+    "specs": [
+      {
+        "name": "Dydis",
+        "value": "20 x 120 cm"
+      },
+      {
+        "name": "Storis",
+        "value": "10 mm"
+      },
+      {
+        "name": "Dėžutėje",
+        "value": "1,44 m²"
+      },
+      {
+        "name": "Paviršius",
+        "value": "Matinis"
+      }
+    ],
+    "stock": 60,
+    "coverage_m2_per_unit": 1.44
+  },
+  {
+    "id": "tiles-004",
+    "name": "Lauko plytelės Granitas Tamsiai Pilkas 60 x 60 cm",
+    "category": "tiles",
+    "price_eur": 29,
+    "description": "Granito struktūros lauko plytelės yra atsparios šalčiui ir kritulių poveikiui. Jas galima klioti terasose, takeliuose ir balkonuose. Plytelės turi šiurkštų paviršių, todėl jos neslysta net esant drėgmei. Storis užtikrina ilgaamžiškumą.",
+    "specs": [
+      {
+        "name": "Dydis",
+        "value": "60 x 60 cm"
+      },
+      {
+        "name": "Storis",
+        "value": "20 mm"
+      },
+      {
+        "name": "Dėžutėje",
+        "value": "1,08 m²"
+      },
+      {
+        "name": "Atsparumas šalčiui",
+        "value": "Taip"
+      }
+    ],
+    "stock": 40,
+    "coverage_m2_per_unit": 1.08
+  },
+  {
+    "id": "tiles-005",
+    "name": "Mozaikinės plytelės Juodos 30 x 30 cm",
+    "category": "tiles",
+    "price_eur": 14.9,
+    "description": "Mozaikinės plytelės sumontuotos ant tinklelio, todėl jas patogu klioti vienu metu. Juodas blizgus paviršius sukuria elegantišką akcentą vonios kambario sienoje ar grindų ruože. Lapas lengvai pjaunamas pjoviklu. Tinka tiek sienoms, tiek grindims su lengvu apkrovimu.",
+    "specs": [
+      {
+        "name": "Dydis lapo",
+        "value": "30 x 30 cm"
+      },
+      {
+        "name": "Vienas lapas",
+        "value": "0,09 m²"
+      },
+      {
+        "name": "Lapų dėžutėje",
+        "value": "8 vnt."
+      },
+      {
+        "name": "Paviršius",
+        "value": "Blizgus"
+      }
+    ],
+    "stock": 0,
+    "coverage_m2_per_unit": 0.72
+  },
+  {
+    "id": "tiles-006",
+    "name": "Plytelių klijai Universalūs Pilki 25 kg",
+    "category": "tiles",
+    "price_eur": 12.4,
+    "description": "Universalūs cementiniai plytelių klijai skirti keraminių ir akmens masės plytelių klijavimui ant sienų bei grindų. Jie turi gerą sukibimą su betonu, gipso plokštėmis ir senomis plytelėmis. Mišinys paruošiamas vandeniu ir lengvai tepamas. Klijai tinka naudoti vidaus patalpose.",
+    "specs": [
+      {
+        "name": "Svoris",
+        "value": "25 kg"
+      },
+      {
+        "name": "Sąnaudos",
+        "value": "5 kg/m²"
+      },
+      {
+        "name": "Naudojimo laikas",
+        "value": "4 val."
+      },
+      {
+        "name": "Spalva",
+        "value": "Pilka"
+      }
+    ],
+    "stock": 150,
+    "coverage_m2_per_unit": 5
+  },
+  {
+    "id": "tiles-007",
+    "name": "Plytelių klijai Greitai Kietėjantys Balti 5 kg",
+    "category": "tiles",
+    "price_eur": 8.9,
+    "description": "Greitai kietėjantys klijai leidžia plyteles iškart užtepti ir sumontuoti mažiau nei per valandą. Jie puikiai tinka mažiems remonto darbams, pvz. vonios kambario sienų taisymui. Klijų baltas atspalvis nedažo plonų plytelių. Pakuotė patogi nešti ir sandėliuoti.",
+    "specs": [
+      {
+        "name": "Svoris",
+        "value": "5 kg"
+      },
+      {
+        "name": "Sąnaudos",
+        "value": "2,5 kg/m²"
+      },
+      {
+        "name": "Kietėjimo laikas",
+        "value": "1 val."
+      },
+      {
+        "name": "Spalva",
+        "value": "Balta"
+      }
+    ],
+    "stock": 75,
+    "coverage_m2_per_unit": 2
+  },
+  {
+    "id": "tiles-008",
+    "name": "Lankstūs plytelių klijai Elastika Balti 20 kg",
+    "category": "tiles",
+    "price_eur": 16.9,
+    "description": "Lankstūs plytelių klijai padidintos elastingumo savybės puikiai tinka šildomoms grindims ir didelio formato plytelėms. Jie atlaiko nedidelius pagrindo judesius ir išvengia plytelių įtrūkimų. Mišinys tepamas glaisto mentele su dantytu kraštu. Klijai skirti vidaus ir pusiau lauko darbams.",
+    "specs": [
+      {
+        "name": "Svoris",
+        "value": "20 kg"
+      },
+      {
+        "name": "Sąnaudos",
+        "value": "4 kg/m²"
+      },
+      {
+        "name": "Naudojimo laikas",
+        "value": "3 val."
+      },
+      {
+        "name": "Lankstumas",
+        "value": "Padidintas"
+      }
+    ],
+    "stock": 45,
+    "coverage_m2_per_unit": 5
+  },
+  {
+    "id": "tiles-009",
+    "name": "Siūlių glazūra Sandarinimo Pilka 5 kg",
+    "category": "tiles",
+    "price_eur": 9.5,
+    "description": "Siūlių glazūra skirta plytelių tarpams užpildyti ir sandarinti. Ji atspari drėgmei, pelėsiui ir įprastoms valymo priemonėms. Glazūra tinka tiek sienų, tiek grindų siūlėms. Prieš naudojimą mišinį reikia išmaišyti su vandeniu iki vientisos masės.",
+    "specs": [
+      {
+        "name": "Svoris",
+        "value": "5 kg"
+      },
+      {
+        "name": "Sąnaudos",
+        "value": "0,5 kg/m²"
+      },
+      {
+        "name": "Siūlės plotis",
+        "value": "iki 10 mm"
+      },
+      {
+        "name": "Spalva",
+        "value": "Pilka"
+      }
+    ],
+    "stock": 110,
+    "coverage_m2_per_unit": 10
+  },
+  {
+    "id": "tiles-010",
+    "name": "Epoksidinis siūlių užpildas Baltas 2 kg",
+    "category": "tiles",
+    "price_eur": 22.9,
+    "description": "Epoksidinis siūlių užpildas yra visiškai nepralaidus vandeniui ir chemikalams. Jis ideališkai tinka virtuvių, baseinų ir dušo kabinų plytelėms. Užpildas nesitraukia džiūstant ir nesudaro pelėsio. Jį patogu tepti ploniu sluoksniu naudojant guminį kaušelį.",
+    "specs": [
+      {
+        "name": "Svoris",
+        "value": "2 kg"
+      },
+      {
+        "name": "Sąnaudos",
+        "value": "0,25 kg/m²"
+      },
+      {
+        "name": "Siūlės plotis",
+        "value": "2–6 mm"
+      },
+      {
+        "name": "Atsparumas drėgmei",
+        "value": "Visiškas"
+      }
+    ],
+    "stock": 30,
+    "coverage_m2_per_unit": 8
+  },
+  {
+    "id": "tiles-011",
+    "name": "Hidroizoliacinė danga Vonios Sandari 10 kg",
+    "category": "tiles",
+    "price_eur": 39.9,
+    "description": "Skystoji hidroizoliacinė danga sukuria vientisą sandarų sluoksnį vonios kambario grindims ir sienoms. Ji apsaugo konstrukciją nuo drėgmės patekimo ir pelėsio atsiradimo. Dangą galima tepti šepečiu, voleliu ar kraštiniu įrankiu. Prieš klojant plyteles, danga turi visiškai išdžiūti.",
+    "specs": [
+      {
+        "name": "Svoris",
+        "value": "10 kg"
+      },
+      {
+        "name": "Sąnaudos",
+        "value": "2 kg/m²"
+      },
+      {
+        "name": "Sluoksnių skaičius",
+        "value": "2"
+      },
+      {
+        "name": "Džiūvimo laikas",
+        "value": "4 val."
+      }
+    ],
+    "stock": 25,
+    "coverage_m2_per_unit": 5
+  },
+  {
+    "id": "tiles-012",
+    "name": "Hidroizoliacinė membrana Vonios Rulonas 1,2 x 10 m",
+    "category": "tiles",
+    "price_eur": 54,
+    "description": "Lanksti hidroizoliacinė membrana su tinklelio sluoksniu skirta vonios kambarių grindims ir kritiniams plotams po plytelėmis. Ji lengvai kerpama žirklėmis ir klojama ant lygaus pagrindo su klijais. Membrana atspari vandeniui ir nepraleidžia drėgmės į perdangą. Rulonas pakankamas nedideliam vonios kambariui.",
+    "specs": [
+      {
+        "name": "Plotis",
+        "value": "1,2 m"
+      },
+      {
+        "name": "Ilgis",
+        "value": "10 m"
+      },
+      {
+        "name": "Storis",
+        "value": "1,2 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Polietilenas"
+      }
+    ],
+    "stock": 18,
+    "coverage_m2_per_unit": 12
+  },
+  {
+    "id": "tiles-013",
+    "name": "Plytelių tarpikliai Kryžiukai 2 mm 200 vnt.",
+    "category": "tiles",
+    "price_eur": 3.2,
+    "description": "Plastikiniai kryžiukai užtikrina vienodus siūlių tarpus tarp plytelių montavimo metu. Jie tinka sienų ir grindų plytelėms su siūlėmis iki 2 mm. Tarpikliai lengvai pašalinami po klijų sukietėjimo. Pakuotėje yra pakankamai kryžiukų nedideliam kambariui.",
+    "specs": [
+      {
+        "name": "Tarpo plotis",
+        "value": "2 mm"
+      },
+      {
+        "name": "Kiekis",
+        "value": "200 vnt."
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Plastikas"
+      },
+      {
+        "name": "Forma",
+        "value": "Kryžiukas"
+      }
+    ],
+    "stock": 180,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-001",
+    "name": "Elektrinis grąžtas Bosch Pro 750 W",
+    "category": "tools",
+    "price_eur": 89.99,
+    "description": "Tinklinis smūginis elektrinis grąžtas, skirtas gręžti medieną, metalą ir plytas namų remonto darbams. Turi reguliuojamą sukimosi greitį ir kairiojo bei dešiniojo sukimosi funkciją. Lengvas korpusas ir ergonomiška rankena užtikrina patogų darbą ilgiau. Komplekte pridedamas rinkinys su gręžtuvais ir laikymo dėklas.",
+    "specs": [
+      {
+        "name": "Galia",
+        "value": "750 W"
+      },
+      {
+        "name": "Maksimalus sukimo momentas",
+        "value": "25 Nm"
+      },
+      {
+        "name": "Griebtuvo dydis",
+        "value": "13 mm"
+      },
+      {
+        "name": "Svoris",
+        "value": "1,8 kg"
+      }
+    ],
+    "stock": 34,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-002",
+    "name": "Akumuliatorinis suktuvas Makita 18 V",
+    "category": "tools",
+    "price_eur": 129.5,
+    "description": "Universalus akumuliatorinis suktuvas, tinkantis sraigtams sukti ir mažiems gręžimo darbams atlikti. Kompaktiškas dizainas leidžia dirbti ankštose erdvėse, pavyzdžiui spintose ar lubose. Ličio jonų akumuliatorius greitai įkraunamas ir ilgai išlaiko energiją. Tinka tiek buitiniam, tiek profesionaliam naudojimui.",
+    "specs": [
+      {
+        "name": "Įtampa",
+        "value": "18 V"
+      },
+      {
+        "name": "Akumuliatorius",
+        "value": "2 Ah"
+      },
+      {
+        "name": "Sukimo momentas",
+        "value": "40 Nm"
+      },
+      {
+        "name": "Svoris",
+        "value": "1,4 kg"
+      }
+    ],
+    "stock": 21,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-003",
+    "name": "Atsuktuvų rinkinys Stanley 10 dalių",
+    "category": "tools",
+    "price_eur": 18.9,
+    "description": "Rinkinys su plokščiais ir kryžminiais atsuktuvų antgaliais, skirtas įvairiems varžtams sukti buityje. Antgaliai pagaminti iš chromu legiruoto plieno, todėl jie atsparūs dilimui. Spalvoti rankenos palengvina atpažinti reikiamą dydį. Rinkinys tinka rakinimo ir remonto darbams namuose.",
+    "specs": [
+      {
+        "name": "Dalių skaičius",
+        "value": "10 vnt."
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Chromo plienas"
+      },
+      {
+        "name": "Rankena",
+        "value": "Guminė"
+      },
+      {
+        "name": "Svoris",
+        "value": "0,4 kg"
+      }
+    ],
+    "stock": 60,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-004",
+    "name": "Dažų volelis Sienų Baltas 180 mm",
+    "category": "tools",
+    "price_eur": 6.49,
+    "description": "Poliamidinis dažų volelis skirtas glotniems ir vidutinio šiurkštumo paviršiams dažyti vidaus patalpose. Volelio danga sugeria dažus tolygiai ir nepalieka dryžių ant sienų. Tvirtas plastikinis rėmas užtikrina patikimą laikymą. Tinka emulsiniams ir akriliniams dažams.",
+    "specs": [
+      {
+        "name": "Plotis",
+        "value": "180 mm"
+      },
+      {
+        "name": "Velenėlio skersmuo",
+        "value": "8 mm"
+      },
+      {
+        "name": "Dangos ilgis",
+        "value": "12 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Poliamidas"
+      }
+    ],
+    "stock": 85,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-005",
+    "name": "Dažų šepetys Universalus 50 mm",
+    "category": "tools",
+    "price_eur": 3.29,
+    "description": "Plokščias dažų šepetys kampams, kraštams ir mažiems paviršiams dažyti. Sintetiniai šereliai lengvai paima ir paskleidžia dažus. Mediniu rankena užtikrina patogų laikymą ilgesnį laiką. Tinka tiek vandens, tiek alkidiniams dažams.",
+    "specs": [
+      {
+        "name": "Plotis",
+        "value": "50 mm"
+      },
+      {
+        "name": "Šereliai",
+        "value": "Sintetiniai"
+      },
+      {
+        "name": "Rankena",
+        "value": "Medinė"
+      },
+      {
+        "name": "Ilgis",
+        "value": "24 cm"
+      }
+    ],
+    "stock": 120,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-006",
+    "name": "Plytelių pjoviklis Dedra 600 mm",
+    "category": "tools",
+    "price_eur": 149,
+    "description": "Rankinis plytelių pjoviklis, skirtas tiesiems keraminių plytelių pjūviams atlikti grindims ir sienoms. Tvirtas bėgelis ir tiksli pjovimo ritinėlis užtikrina švarią pjūvio liniją. Pjoviklis turi integruotą lūžio mechanizmą, kuris palengvina darbą. Tinkamas tiek amatininkams, tiek namų meistrams.",
+    "specs": [
+      {
+        "name": "Pjūvio ilgis",
+        "value": "600 mm"
+      },
+      {
+        "name": "Plytelių storis",
+        "value": "iki 12 mm"
+      },
+      {
+        "name": "Pjovimo ritinėlis",
+        "value": "Volframo karbidas"
+      },
+      {
+        "name": "Svoris",
+        "value": "6,2 kg"
+      }
+    ],
+    "stock": 12,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-007",
+    "name": "Gulsčiukas Stanley 80 cm",
+    "category": "tools",
+    "price_eur": 24.75,
+    "description": "Aliumininis gulsčiukas, skirtas tiksliai nustatyti horizontalius ir vertikalius paviršius sienų montavimo darbams. Tris ampulės su skirtingomis kryptimis leidžia matuoti be papildomų įrankių. Profiliuotas korpusas yra tvirtas ir atsparus smūgiams. Tinka baldams, durims ir lentynoms montuoti.",
+    "specs": [
+      {
+        "name": "Ilgis",
+        "value": "80 cm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Aliuminis"
+      },
+      {
+        "name": "Ampulių skaičius",
+        "value": "3 vnt."
+      },
+      {
+        "name": "Svoris",
+        "value": "0,9 kg"
+      }
+    ],
+    "stock": 44,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-008",
+    "name": "Mentelė tinkavimui Vilkas 280 mm",
+    "category": "tools",
+    "price_eur": 12.9,
+    "description": "Plieninė mentelė tinkui, skiedinui ir glaistui tepti ant sienų bei lubų. Lanksti, bet tvirta geležtė leidžia lygiai paskirstyti medžiagą. Ergonomiška plastikinė rankena mažina rankų nuovargį. Puikiai tinka vidaus ir lauko remonto darbams.",
+    "specs": [
+      {
+        "name": "Geležtės ilgis",
+        "value": "280 mm"
+      },
+      {
+        "name": "Geležtės plotis",
+        "value": "120 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Nerūdijantis plienas"
+      },
+      {
+        "name": "Rankena",
+        "value": "Plastikinė"
+      }
+    ],
+    "stock": 57,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-009",
+    "name": "Matavimo ruletė Stanley 5 m",
+    "category": "tools",
+    "price_eur": 9.99,
+    "description": "Kompaktiška matavimo ruletė su plieniniu lankeliu, skirta atstumams ir matmenims matuoti namuose bei remontuojant. Lankelis turi aiškią centimetrų ir milimetrų skalę, kuri lengvai skaitoma. Automatinis fiksatorius leidžia patogiai užfiksuoti reikiamą ilgį. Ruletė su stipria plastikine apdaila apsaugo nuo smūgių.",
+    "specs": [
+      {
+        "name": "Ilgis",
+        "value": "5 m"
+      },
+      {
+        "name": "Plotis",
+        "value": "19 mm"
+      },
+      {
+        "name": "Lankelio medžiaga",
+        "value": "Plienas"
+      },
+      {
+        "name": "Korpuso medžiaga",
+        "value": "ABS plastikas"
+      }
+    ],
+    "stock": 0,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-010",
+    "name": "Dažų ritinys Sienų Balta 10 l",
+    "category": "tools",
+    "price_eur": 4.5,
+    "description": "Plastikinis dažų kibiras su rėmeliu, skirtas dažų volelių pakrovimui ir nuvalymui. Dažams patogu iš jo semti, o rėmelis leidžia nuvarvėti perteklių. Atsparus plyšimams ir cheminiams valikliams. Tinka vidaus ir lauko dažymo darbams.",
+    "specs": [
+      {
+        "name": "Talpa",
+        "value": "10 l"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Polipropilenas"
+      },
+      {
+        "name": "Spalva",
+        "value": "Balta"
+      },
+      {
+        "name": "Svoris",
+        "value": "0,3 kg"
+      }
+    ],
+    "stock": 73,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-011",
+    "name": "Smūginis grąžtų rinkinys Bosch 15 dalių",
+    "category": "tools",
+    "price_eur": 21.4,
+    "description": "Rinkinys su cilindriniais grąžtais betonui, plytoms, medienai ir metalui gręžti. Grąžtų galai padengti titano sluoksniu, todėl jie ilgiau išlieka aštrūs. Kiekvienas grąžtas turi aiškiai pažymėtą skersmenį ant kotelio. Rinkinys patogioje plastikinėje dėžutėje tinka namų meistrams.",
+    "specs": [
+      {
+        "name": "Dalių skaičius",
+        "value": "15 vnt."
+      },
+      {
+        "name": "Skersmenų intervalas",
+        "value": "3–10 mm"
+      },
+      {
+        "name": "Danga",
+        "value": "Titanas"
+      },
+      {
+        "name": "Kotelio tipas",
+        "value": "Cilindrinis"
+      }
+    ],
+    "stock": 48,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-012",
+    "name": "Laikinas lygintuvas Vilkas 200 mm",
+    "category": "tools",
+    "price_eur": 7.85,
+    "description": "Plastikinis plokščias lygintuvas, skirtas tinko ir glaisto paviršiams lyginti po tepimo. Didelis ir lygus pagrindas užtikrina tolygų rezultatą be įbrėžimų. Patogi rankena leidžia dirbti ilgai be nuovargio. Tinka vidaus sienų ir lubų apdailai.",
+    "specs": [
+      {
+        "name": "Ilgis",
+        "value": "200 mm"
+      },
+      {
+        "name": "Plotis",
+        "value": "80 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Polipropilenas"
+      },
+      {
+        "name": "Svoris",
+        "value": "0,25 kg"
+      }
+    ],
+    "stock": 39,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "tools-013",
+    "name": "Dažų šepetys Kampų 25 mm",
+    "category": "tools",
+    "price_eur": 2.19,
+    "description": "Mažas kampinis dažų šepetys, skirtas siaurų kraštų ir sunkiai pasiekiamų vietų dažymui. Trumpi šereliai leidžia tiksliai valdyti dažų kiekį. Lengva rankena ilgam darbui be nuovargio. Tinka vandens pagrindo dažams ant sienų, durų ir langų rėmų.",
+    "specs": [
+      {
+        "name": "Plotis",
+        "value": "25 mm"
+      },
+      {
+        "name": "Šereliai",
+        "value": "Sintetiniai"
+      },
+      {
+        "name": "Rankena",
+        "value": "Plastikinė"
+      },
+      {
+        "name": "Ilgis",
+        "value": "18 cm"
+      }
+    ],
+    "stock": 95,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-001",
+    "name": "Maišytuvas Aqua Pro Virtuvinis 35 mm",
+    "category": "plumbing",
+    "price_eur": 69.9,
+    "description": "Aukštos kokybės virtuvinis maišytuvas su aukštu snapu ir ištraukiama dušo galvute. Tinka montuoti ant virtuvės kriauklės su vienu svirtiniu valdymu. Gaminys pagamintas iš latūno su chromo danga, todėl yra atsparus korozijai ir kalkių nuosėdoms. Sukimo mechanizmas su keraminiais diskais užtikrina tylią ir sandarią eksploataciją.",
+    "specs": [
+      {
+        "name": "Medžiaga",
+        "value": "Latūnas su chromu"
+      },
+      {
+        "name": "Montavimas",
+        "value": "Ant kriauklės, vienas svirtis"
+      },
+      {
+        "name": "Snapo aukštis",
+        "value": "22 cm"
+      },
+      {
+        "name": "Garantija",
+        "value": "5 metai"
+      }
+    ],
+    "stock": 34,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-002",
+    "name": "Maišytuvas Aqua Pro Vonios 40 mm",
+    "category": "plumbing",
+    "price_eur": 84.5,
+    "description": "Vonios maišytuvas skirtas montuoti ant vonios kraštinės arba sienos. Turi keraminį sukimo mechanizmą, kuris užtikrina ilgaamžiškumą ir tikslų temperatūros reguliavimą. Paviršius padengtas blizgia chromo danga, lengvai valomas. Tinka tiek karštam, tiek šaltam vandeniui.",
+    "specs": [
+      {
+        "name": "Medžiaga",
+        "value": "Latūnas su chromu"
+      },
+      {
+        "name": "Montavimas",
+        "value": "Ant vonios kraštinės"
+      },
+      {
+        "name": "Ašies skersmuo",
+        "value": "40 mm"
+      },
+      {
+        "name": "Darbinis slėgis",
+        "value": "10 bar"
+      }
+    ],
+    "stock": 0,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-003",
+    "name": "Dušo komplektas Termo Plius 3 funkcijos",
+    "category": "plumbing",
+    "price_eur": 129,
+    "description": "Dušo komplektas, kurį sudaro maišytuvas, dušo galvutė ir lankstioji žarna. Tinka įrengti dušo kabinoje arba vonioje, kur reikia patogaus ir stabilaus vandens srauto. Termostatinis mechanizmas automatiškai palaiko pasirinktą temperatūrą. Dušo galvutė turi tris purškimo režimus.",
+    "specs": [
+      {
+        "name": "Komplekto dalys",
+        "value": "Maišytuvas, galvutė, žarna"
+      },
+      {
+        "name": "Žarnos ilgis",
+        "value": "150 cm"
+      },
+      {
+        "name": "Purškimo režimai",
+        "value": "3 vnt."
+      },
+      {
+        "name": "Medžiaga",
+        "value": "ABS ir nerūdijantis plienas"
+      }
+    ],
+    "stock": 18,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-004",
+    "name": "Dušo komplektas Lietus Plius su lubine galvute",
+    "category": "plumbing",
+    "price_eur": 219.9,
+    "description": "Lubinės dušo galvutės komplektas su sienine laikikliu ir termostatiniu maišytuvu. Skirtas įrengti erdvioje dušo zonoje, suteikiant lietaus efekto srautą. Galvutė pagaminta iš nerūdijančio plieno ir lengvai nuvalomos nuo kalkių. Komplektas tinka montuoti ant sienos su standartiniais tvirtinimo elementais.",
+    "specs": [
+      {
+        "name": "Galvutės skersmuo",
+        "value": "250 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Nerūdijantis plienas"
+      },
+      {
+        "name": "Laikiklio ilgis",
+        "value": "40 cm"
+      },
+      {
+        "name": "Vandens srautas",
+        "value": "12 l/min"
+      }
+    ],
+    "stock": 7,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-005",
+    "name": "Vamzdis PPR Stiprus 20 mm",
+    "category": "plumbing",
+    "price_eur": 4.8,
+    "description": "Polipropileninis vamzdis karštam ir šaltam vandeniui tiekti. Lengvai jungiamas lydymo būdu, todėl sujungimai būna patikimi ir sandarūs. Vamzdis atsparus kalkių nuosėdoms ir cheminei korozijai. Tinka vidaus vandentiekio sistemoms įrengti butuose ir namuose.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "20 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "4 m"
+      },
+      {
+        "name": "Darbinė temperatūra",
+        "value": "Iki 70 °C"
+      },
+      {
+        "name": "Darbinis slėgis",
+        "value": "20 bar"
+      }
+    ],
+    "stock": 120,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-006",
+    "name": "Vamzdis PEX Lankstus 16 mm",
+    "category": "plumbing",
+    "price_eur": 32.4,
+    "description": "Sieto struktūros polietileno vamzdis, lengvai lenkiamas rankomis be įrankių. Naudojamas grindinio šildymo ir vandentiekio linijoms įrengti. Vamzdis atsparus šalčiui ir nedeformuojasi esant žemai temperatūrai. Ritinys leidžia sumažinti jungčių skaičių ir taupyti laiką.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "16 mm"
+      },
+      {
+        "name": "Ritinio ilgis",
+        "value": "100 m"
+      },
+      {
+        "name": "Darbinė temperatūra",
+        "value": "Iki 95 °C"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Sietinis polietilenas"
+      }
+    ],
+    "stock": 45,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-007",
+    "name": "Vamzdžio jungė PPR Lygi 25 mm",
+    "category": "plumbing",
+    "price_eur": 1.35,
+    "description": "Lygi polipropileninė jungė dviejų vamzdžių sujungimui tiesiame ruože. Naudojama kartu su PPR vamzdžiais lydymo montavimo būdu. Jungė sandari, atspari slėgiui ir cheminiam poveikiui. Pakuotėje pateikiamas vienas gabalas.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "25 mm"
+      },
+      {
+        "name": "Tipas",
+        "value": "Tiesi jungė"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Polipropilenas"
+      },
+      {
+        "name": "Darbinis slėgis",
+        "value": "25 bar"
+      }
+    ],
+    "stock": 200,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-008",
+    "name": "Alkūnė PPR Kampinė 90° 20 mm",
+    "category": "plumbing",
+    "price_eur": 0.95,
+    "description": "Kampinė 90 laipsnių alkūnė vamzdžių kampams formuoti vandentiekio sistemose. Montuojama lydymo būdu, todėl sujungimas tampa vientisas ir sandarus. Gaminys išlaiko formą esant aukštai temperatūrai. Tinka tiek karštam, tiek šaltam vandeniui.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "20 mm"
+      },
+      {
+        "name": "Kampas",
+        "value": "90°"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Polipropilenas"
+      },
+      {
+        "name": "Darbinė temperatūra",
+        "value": "Iki 70 °C"
+      }
+    ],
+    "stock": 0,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-009",
+    "name": "Sifonas Universalus Kriauklei 40 mm",
+    "category": "plumbing",
+    "price_eur": 15.9,
+    "description": "Universalus kriauklės sifonas, skirtas nutekėjimo sistemai sujungti su praustuvu. Turi nuimamą valymo dangtelį, kuris palengvina plaukų ir nešvarumų pašalinimą. Plastikinis korpusas yra atsparus cheminėms valymo priemonėms. Tinka kriauklėms su 40 mm išleidimo anga.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "40 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Polipropilenas"
+      },
+      {
+        "name": "Aukštis",
+        "value": "18 cm"
+      },
+      {
+        "name": "Tipas",
+        "value": "Butelio tipo"
+      }
+    ],
+    "stock": 60,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-010",
+    "name": "Sifonas Chromuotas Dušui 50 mm",
+    "category": "plumbing",
+    "price_eur": 22.5,
+    "description": "Chromuotas dušo sifonas su grindų įleidimo angos dangteliu. Užtikrina greitą vandens nutekėjimą ir neleidžia skverbtis kvapams iš kanalizacijos. Paviršius lengvai valomas ir išlieka blizgus ilgą laiką. Tinka dušo padėklams ir grindų įleidimams.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "50 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Žalvaris su chromu"
+      },
+      {
+        "name": "Nutekėjimo srautas",
+        "value": "40 l/min"
+      },
+      {
+        "name": "Dangtelio tipas",
+        "value": "Nerūdijantis plienas"
+      }
+    ],
+    "stock": 26,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-011",
+    "name": "Sanitarinis silikonas Balta 310 ml",
+    "category": "plumbing",
+    "price_eur": 6.9,
+    "description": "Sanitarinis silikonas drėgnoms patalpoms sandarinti, pavyzdžiui, vonioms, dušams ir virtuvės darbo paviršiams. Pasižymi atsparumu pelėsiui ir vandeniui, todėl sandūros išlieka sandarios. Silikonas po sukietėjimo išlieka elastingas ir neįtrūksta. Tinka naudoti ant keramikos, stiklo ir emalio.",
+    "specs": [
+      {
+        "name": "Tūris",
+        "value": "310 ml"
+      },
+      {
+        "name": "Spalva",
+        "value": "Balta"
+      },
+      {
+        "name": "Džiūvimo laikas",
+        "value": "24 val."
+      },
+      {
+        "name": "Sąnaudos",
+        "value": "Apie 6 m siūlės 6 mm skersmens"
+      }
+    ],
+    "stock": 85,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-012",
+    "name": "Sanitarinis silikonas Skaidrus Antipelėsis 280 ml",
+    "category": "plumbing",
+    "price_eur": 5.6,
+    "description": "Skaidrus sanitarinis silikonas su antipelėsio priedais, skirtas drėgnoms zonoms sandarinti. Tinka vonios kampams, plytelių siūlėms ir stiklinėms dušo sienoms. Sukietėjęs silikonas išlieka skaidrus ir nepagelsta. Gerai prikimba prie stiklo ir glazūruotų paviršių.",
+    "specs": [
+      {
+        "name": "Tūris",
+        "value": "280 ml"
+      },
+      {
+        "name": "Spalva",
+        "value": "Skaidri"
+      },
+      {
+        "name": "Temperatūrinis atsparumas",
+        "value": "Nuo -40 °C iki +150 °C"
+      },
+      {
+        "name": "Džiūvimo laikas",
+        "value": "24 val."
+      }
+    ],
+    "stock": 0,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "plumbing-013",
+    "name": "Santechninė juosta PTFE 12 mm",
+    "category": "plumbing",
+    "price_eur": 0.85,
+    "description": "Teflono juosta sriegtiems vamzdžių jungtims sandarinti. Įvyniojama ant sriegio prieš sukant jungtį, kad sandarumas būtų patikimas. Juosta atspari cheminėms medžiagoms ir aukštai temperatūrai. Tinka vandentiekio ir šildymo sistemų sriegiams.",
+    "specs": [
+      {
+        "name": "Plotis",
+        "value": "12 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "12 m"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "PTFE"
+      },
+      {
+        "name": "Darbinė temperatūra",
+        "value": "Iki 200 °C"
+      }
+    ],
+    "stock": 150,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-001",
+    "name": "Elektros laidas Volta VVG 3x1,5 100 m",
+    "category": "electrical",
+    "price_eur": 84.9,
+    "description": "Varinis trijų gyslų lankstus elektros laidas skirtas elektros instaliacijai patalpose ir lauke esant sausoms ir drėgnoms sąlygoms. Laidas turi PVC izoliaciją, kuri apsaugo nuo mechaninių pažeidimų ir ilgaamžiškumo. Tinka elektros tinklų tiesimui buityje, sodo namuose ir ūkiniuose pastatuose. Kiekvienas ritinys patikrintas pagal galiojančius Lietuvos standartus.",
+    "specs": [
+      {
+        "name": "Gyslų skaičius",
+        "value": "3"
+      },
+      {
+        "name": "Skerspjūvis",
+        "value": "1,5 mm²"
+      },
+      {
+        "name": "Ilgis",
+        "value": "100 m"
+      },
+      {
+        "name": "Įtampa",
+        "value": "450/750 V"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Varis"
+      }
+    ],
+    "stock": 42,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-002",
+    "name": "Kištukinis lizdas Lumen Baltas dvigubas",
+    "category": "electrical",
+    "price_eur": 6.49,
+    "description": "Dvigubas įleidžiamas kištukinis lizdas su įžeminimo kontaktu, skirtas montuoti sienoje po tinkuotu arba gipso kartono paviršiumi. Lizdas pagamintas iš atsparios degiai plastikinės medžiagos, kuri neleidžia kibirkštims plisti. Tinka virtuvėms, svetainėms ir miegamiesiems. Montavimas paprastas, naudojant standartinę įleidžiamąją dėžutę.",
+    "specs": [
+      {
+        "name": "Lizdų skaičius",
+        "value": "2"
+      },
+      {
+        "name": "Srovė",
+        "value": "16 A"
+      },
+      {
+        "name": "Įtampa",
+        "value": "230 V"
+      },
+      {
+        "name": "Spalva",
+        "value": "Balta"
+      },
+      {
+        "name": "Apsauga",
+        "value": "IP20"
+      }
+    ],
+    "stock": 128,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-003",
+    "name": "Sieninis jungiklis Lumen Vienpolis Baltas",
+    "category": "electrical",
+    "price_eur": 3.19,
+    "description": "Vienpolis sieninis jungiklis šviestuvams valdyti įprastose gyvenamųjų namų patalpose. Jungiklio mechanizmas tylus ir atsparus dažnam naudojimui, kontaktai pagaminti iš sidabro lydinio. Tinka montuoti į standartines įleidžiamas dėžutes. Gali būti derinamas su kitais to paties prekės ženklo rėmeliais.",
+    "specs": [
+      {
+        "name": "Tipas",
+        "value": "Vienpolis"
+      },
+      {
+        "name": "Srovė",
+        "value": "10 A"
+      },
+      {
+        "name": "Įtampa",
+        "value": "250 V"
+      },
+      {
+        "name": "Spalva",
+        "value": "Balta"
+      },
+      {
+        "name": "Gyvavimo ciklai",
+        "value": "100 000"
+      }
+    ],
+    "stock": 156,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-004",
+    "name": "LED lemputė Volta E27 Šilta 9 W",
+    "category": "electrical",
+    "price_eur": 4.29,
+    "description": "Energiją taupanti LED lemputė su standartiniu E27 cokoliu, skirta pakeisti įprastas kaitrines lempas. Šviesa šilta, be mirgėjimo, tinka svetainėms, miegamiesiems ir koridoriams. Lemputė įšyla greitai ir neskleidžia infraraudonųjų spindulių. Turi ilgą tarnavimo laiką, kuris ženkliai viršija tradicines lemputes.",
+    "specs": [
+      {
+        "name": "Galia",
+        "value": "9 W"
+      },
+      {
+        "name": "Šviesos srautas",
+        "value": "806 lm"
+      },
+      {
+        "name": "Spalvos temperatūra",
+        "value": "2700 K"
+      },
+      {
+        "name": "Cokolis",
+        "value": "E27"
+      },
+      {
+        "name": "Tarnavimo laikas",
+        "value": "25 000 h"
+      }
+    ],
+    "stock": 210,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-005",
+    "name": "LED lemputė Volta GU10 Balta 5 W",
+    "category": "electrical",
+    "price_eur": 2.79,
+    "description": "Kompaktiška LED lemputė įleidžiamiems šviestuvams su GU10 jungtimi, skirta apšvietimui virtuvėje ir vonios kambaryje. Šviesa neutrali balta, suteikia aiškų ir malonų apšvietimą darbo zonoms. Lemputė atspari dažnam įjungimui ir išjungimui. Montuojama be įrankių, tiesiog įsukant į šviestuvo lizdą.",
+    "specs": [
+      {
+        "name": "Galia",
+        "value": "5 W"
+      },
+      {
+        "name": "Šviesos srautas",
+        "value": "400 lm"
+      },
+      {
+        "name": "Spalvos temperatūra",
+        "value": "4000 K"
+      },
+      {
+        "name": "Cokolis",
+        "value": "GU10"
+      },
+      {
+        "name": "Kampas",
+        "value": "36°"
+      }
+    ],
+    "stock": 0,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-006",
+    "name": "Ilgintuvas Lumen 5 lizdų 3 m",
+    "category": "electrical",
+    "price_eur": 14.9,
+    "description": "Ilgintuvas su penkiais įžeminto tipo lizdais ir įjungimo jungikliu, skirtas naudoti buityje ir biure. Kabelis apsaugotas nuo perkaitimo, o lizdai turi vaikų apsaugas. Tinka prijungti kelis įrenginius vienu metu. Kabelio ilgis leidžia patogiai pasiekti toli esančius lizdus.",
+    "specs": [
+      {
+        "name": "Lizdų skaičius",
+        "value": "5"
+      },
+      {
+        "name": "Kabelio ilgis",
+        "value": "3 m"
+      },
+      {
+        "name": "Maksimali galia",
+        "value": "3500 W"
+      },
+      {
+        "name": "Kabelio skerspjūvis",
+        "value": "3 x 1,5 mm²"
+      },
+      {
+        "name": "Spalva",
+        "value": "Juoda"
+      }
+    ],
+    "stock": 67,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-007",
+    "name": "Ilgintuvas Lumen 4 lizdų 10 m su ritė",
+    "category": "electrical",
+    "price_eur": 27.5,
+    "description": "Ilgintuvas ant plastikinio ritės su keturiais įžeminto tipo lizdais, skirtas sodui, garažui ir dirbtuvėms. Ritė su šiluminiu saugikliu apsaugo kabelį nuo perkaitimo, kai jis visiškai išvyniotas. Korpusas atsparus smūgiams ir purslams. Kabelis lankstus net esant žemai temperatūrai.",
+    "specs": [
+      {
+        "name": "Lizdų skaičius",
+        "value": "4"
+      },
+      {
+        "name": "Kabelio ilgis",
+        "value": "10 m"
+      },
+      {
+        "name": "Maksimali galia",
+        "value": "3680 W"
+      },
+      {
+        "name": "Apsauga",
+        "value": "IP44"
+      },
+      {
+        "name": "Kabelio skerspjūvis",
+        "value": "3 x 1,5 mm²"
+      }
+    ],
+    "stock": 34,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-008",
+    "name": "Automatinis saugiklis Volta C16 1P",
+    "category": "electrical",
+    "price_eur": 5.99,
+    "description": "Vienpolis automatinis saugiklis su C charakteristika, skirtas apsaugoti elektros grandines nuo perkrovos ir trumpojo jungimo. Montuojamas ant DIN bėgelio skydelyje. Saugiklis greitai reaguoja į pavojingas srovės vertes ir nesunkiai atstatomas. Tinka butų ir namų elektros skydams.",
+    "specs": [
+      {
+        "name": "Srovė",
+        "value": "16 A"
+      },
+      {
+        "name": "Polių skaičius",
+        "value": "1"
+      },
+      {
+        "name": "Charakteristika",
+        "value": "C"
+      },
+      {
+        "name": "Įtampa",
+        "value": "230/400 V"
+      },
+      {
+        "name": "Išjungimo geba",
+        "value": "6 kA"
+      }
+    ],
+    "stock": 95,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-009",
+    "name": "Automatinis saugiklis Volta B25 3P",
+    "category": "electrical",
+    "price_eur": 21.4,
+    "description": "Trijų polių automatinis saugiklis su B charakteristika, skirtas trifazėms elektros grandinėms apsaugoti. Naudojamas elektriniams varikliams, dirbtuvių įrangai ir ūkiniams pastatams. Saugiklis montuojamas ant DIN bėgelio ir turi aiškiai matomą padėties indikatorių. Gaminys atitinka tarptautinius saugumo reikalavimus.",
+    "specs": [
+      {
+        "name": "Srovė",
+        "value": "25 A"
+      },
+      {
+        "name": "Polių skaičius",
+        "value": "3"
+      },
+      {
+        "name": "Charakteristika",
+        "value": "B"
+      },
+      {
+        "name": "Įtampa",
+        "value": "400 V"
+      },
+      {
+        "name": "Išjungimo geba",
+        "value": "10 kA"
+      }
+    ],
+    "stock": 18,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-010",
+    "name": "Paskirstymo dėžutė Lumen IP65 Pilka",
+    "category": "electrical",
+    "price_eur": 12.9,
+    "description": "Hermetiška paskirstymo dėžutė elektros jungtims lauke ir drėgnose patalpose apsaugoti. Dėžutės korpusas pagamintas iš UV stabilaus polikarbonato, o dangtelis tvirtinamas varžtais. Viduje yra montavimo platforma ir kabelių įvedimo angos. Tinka pastatų fasadams, rūsiams ir sodo elektrai.",
+    "specs": [
+      {
+        "name": "Apsaugos klasė",
+        "value": "IP65"
+      },
+      {
+        "name": "Matmenys",
+        "value": "150 x 110 x 70 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Polikarbonatas"
+      },
+      {
+        "name": "Spalva",
+        "value": "Pilka"
+      },
+      {
+        "name": "Kabelių įvadai",
+        "value": "4"
+      }
+    ],
+    "stock": 73,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-011",
+    "name": "Įleidžiama dėžutė Volta Ø68 mm",
+    "category": "electrical",
+    "price_eur": 0.89,
+    "description": "Apvali įleidžiama dėžutė elektros jungikliams ir lizdams montuoti į betoninę arba plytų sieną. Dėžutė pagaminta iš tvirto halogenų neturinčio plastiko, kuris atsparus smūgiams. Turi išmuštas kabelių įvedimo angas ir tvirtinimo ausis. Tinka standartiniams rėmeliams ir mechanizmams.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "68 mm"
+      },
+      {
+        "name": "Gylis",
+        "value": "45 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Halogenų neturintis plastikas"
+      },
+      {
+        "name": "Spalva",
+        "value": "Balta"
+      },
+      {
+        "name": "Montavimas",
+        "value": "Sienoje"
+      }
+    ],
+    "stock": 240,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "electrical-012",
+    "name": "Elektros kabelis Volta NYM-J 3x2,5 50 m",
+    "category": "electrical",
+    "price_eur": 49.9,
+    "description": "Standartinis vario laidas su PVC apvalkalu, skirtas stacionariai elektros instaliacijai sausose patalpose. Laidas turi tris gysles su spalvine izoliacija ir lengvai montuojamas. Tinka sienoms, lubų ir pertvarų montavimui. Ritinys sandariai supakuotas ir apsaugotas nuo drėgmės.",
+    "specs": [
+      {
+        "name": "Gyslų skaičius",
+        "value": "3"
+      },
+      {
+        "name": "Skerspjūvis",
+        "value": "2,5 mm²"
+      },
+      {
+        "name": "Ilgis",
+        "value": "50 m"
+      },
+      {
+        "name": "Įtampa",
+        "value": "300/500 V"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Varis"
+      }
+    ],
+    "stock": 55,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "garden-001",
+    "name": "Sodo žarna Žalia 25 m",
+    "category": "garden",
+    "price_eur": 34.9,
+    "description": "Lanksti sodo žarna, skirta laistyti daržą, gėlynus ir veją. Ji pagaminta iš daugiasluoksnės medžiagos, todėl nesivynioja ir neįtrūksta net esant aukštam slėgiui. Žarna atspari saulės ultravioletiniams spinduliams ir išlaiko elastingumą žemoje temperatūroje. Ją patogu naudoti kartu su standartiniais jungtimis.",
+    "specs": [
+      {
+        "name": "Ilgis",
+        "value": "25 m"
+      },
+      {
+        "name": "Skersmuo",
+        "value": "1/2 colio"
+      },
+      {
+        "name": "Darbinis slėgis",
+        "value": "8 bar"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Daugiasluoksnė guma"
+      }
+    ],
+    "stock": 85,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "garden-002",
+    "name": "Sodo žarna Plona 50 m",
+    "category": "garden",
+    "price_eur": 46.5,
+    "description": "Ilga sodo žarna su plona sienele, skirta dideliems sodams ir daržams. Ji lengva ir lengvai ritinama, todėl ją patogu tempti per visą teritoriją. Žarnos paviršius atsparus įbrėžimams ir šalčiui. Ji tinka tiek vandens, tiek trąšų tirpalų laistymui.",
+    "specs": [
+      {
+        "name": "Ilgis",
+        "value": "50 m"
+      },
+      {
+        "name": "Skersmuo",
+        "value": "3/4 colio"
+      },
+      {
+        "name": "Svoris",
+        "value": "4,2 kg"
+      },
+      {
+        "name": "Darbinis slėgis",
+        "value": "6 bar"
+      }
+    ],
+    "stock": 40,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "garden-003",
+    "name": "Veja sėkla Universali 1 kg",
+    "category": "garden",
+    "price_eur": 12.9,
+    "description": "Universali žolių mišinys, skirtas naujai veja įrengti ar seną vejos dangą atnaujinti. Mišinį sudaro greitai dygstančios ir tankiai augančios žolių rūšys. Sėklas galima sėti saulėtoje ar pusiau šešėlinėje vietoje. Sėjant rekomenduojama laikytis nurodytos normos, kad veja būtų tolygi.",
+    "specs": [
+      {
+        "name": "Svoris",
+        "value": "1 kg"
+      },
+      {
+        "name": "Sąnaudos",
+        "value": "30 g/m²"
+      },
+      {
+        "name": "Dygimo laikas",
+        "value": "7–14 dienų"
+      },
+      {
+        "name": "Tinka",
+        "value": "Saulė ir pusšešėlis"
+      }
+    ],
+    "stock": 120,
+    "coverage_m2_per_unit": 33
+  },
+  {
+    "id": "garden-004",
+    "name": "Veja sėkla Šešėliui 2 kg",
+    "category": "garden",
+    "price_eur": 21.4,
+    "description": "Žolių mišinys, sukurtas specialiai vejai po medžiais ir šešėlinėse vietose. Jį sudaro šešėlį toleruojančios žolės, kurios išlieka tankios ir žalios. Sėklos turi didelį dygumą ir gerai įsitvirtina dirvoje. Rekomenduojama sėti pavasarį arba ankstyvą rudenį.",
+    "specs": [
+      {
+        "name": "Svoris",
+        "value": "2 kg"
+      },
+      {
+        "name": "Sąnaudos",
+        "value": "40 g/m²"
+      },
+      {
+        "name": "Dygumas",
+        "value": "Ne mažiau kaip 85 %"
+      },
+      {
+        "name": "Sėjos laikas",
+        "value": "Balandis–rugsėjis"
+      }
+    ],
+    "stock": 60,
+    "coverage_m2_per_unit": 50
+  },
+  {
+    "id": "garden-005",
+    "name": "Trąša Rudeninė 4 kg",
+    "category": "garden",
+    "price_eur": 16.8,
+    "description": "Granuliuota trąša, skirta vejai paruošti žiemai ir stiprinti šaknų sistemą. Ji turi daug kalio ir fosforo, todėl žolė atsparesnė šalčiui ir ligoms. Trąšą galima berti rankiniu ar mechaniniu barstytuvu. Po tręšimo veją reikia gerai palaistyti.",
+    "specs": [
+      {
+        "name": "Svoris",
+        "value": "4 kg"
+      },
+      {
+        "name": "Sąnaudos",
+        "value": "40 g/m²"
+      },
+      {
+        "name": "Azoto kiekis",
+        "value": "5 %"
+      },
+      {
+        "name": "Kalio kiekis",
+        "value": "15 %"
+      }
+    ],
+    "stock": 75,
+    "coverage_m2_per_unit": 100
+  },
+  {
+    "id": "garden-006",
+    "name": "Trąša Pomidorams Skysta 1 l",
+    "category": "garden",
+    "price_eur": 6.9,
+    "description": "Skystas koncentratas pomidorams, agurkams ir kitiems daržovėms maitinti. Trąšoje yra mikroelementų, kurie padeda išvengti vaisių puvinio ir lapų geltonavimo. Koncentratą reikia atskiesti vandeniu pagal instrukciją. Tinka laistyti tiesiai po augalo šaknimis.",
+    "specs": [
+      {
+        "name": "Talpa",
+        "value": "1 l"
+      },
+      {
+        "name": "Skiedimas",
+        "value": "1:100"
+      },
+      {
+        "name": "Azoto kiekis",
+        "value": "4 %"
+      },
+      {
+        "name": "Kalio kiekis",
+        "value": "8 %"
+      }
+    ],
+    "stock": 5,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "garden-007",
+    "name": "Sodo kastuvas Plieninis",
+    "category": "garden",
+    "price_eur": 18.5,
+    "description": "Tvirtas plieninis kastuvas kasimui, žemės kėlimui ir kompostavimui. Ašmenys pagaminti iš šalto kalimo plieno, todėl jie ilgai išlieka aštrūs. Rankena iš buko medienos yra patogi laikyti ir atspari smūgiams. Įrankis tinka tiek sodo darbams, tiek sunkesniai žemei.",
+    "specs": [
+      {
+        "name": "Ilgis",
+        "value": "120 cm"
+      },
+      {
+        "name": "Svoris",
+        "value": "1,8 kg"
+      },
+      {
+        "name": "Ašmenų plotis",
+        "value": "22 cm"
+      },
+      {
+        "name": "Rankena",
+        "value": "Bukas"
+      }
+    ],
+    "stock": 30,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "garden-008",
+    "name": "Sodo grėblys Metalinis",
+    "category": "garden",
+    "price_eur": 11.2,
+    "description": "Metalinis grėblys lapams, šakelėms ir žolei surinkti sode. Dantys tvirti ir lenkti, todėl jie nesulūžta ir gerai valo žemę. Rankena patvari ir patogi laikyti abiem rankomis. Tinka pavasarinei sodo tvarkai.",
+    "specs": [
+      {
+        "name": "Dantų skaičius",
+        "value": "14"
+      },
+      {
+        "name": "Plotis",
+        "value": "32 cm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "150 cm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Plienas"
+      }
+    ],
+    "stock": 48,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "garden-009",
+    "name": "Sodo sekatorius Profesionalus",
+    "category": "garden",
+    "price_eur": 24.9,
+    "description": "Profesionalus sekatorius krūmams, rožėms ir vaismedžiams genėti. Ašmenys pagaminti iš kietojo plieno su teflono danga, todėl pjūvis lygus. Spyruoklė užtikrina sklandų veikimą ilgai naudojant. Rankenos apsaugotos neslystančia danga.",
+    "specs": [
+      {
+        "name": "Pjovimo skersmuo",
+        "value": "25 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "21 cm"
+      },
+      {
+        "name": "Svoris",
+        "value": "240 g"
+      },
+      {
+        "name": "Ašmenys",
+        "value": "Kietasis plienas"
+      }
+    ],
+    "stock": 62,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "garden-010",
+    "name": "Molio vazonas Klasikinis 30 cm",
+    "category": "garden",
+    "price_eur": 15.9,
+    "description": "Klasikinis molinis vazonas gėlėms, žolelėms ar nedideliems krūmams auginti. Molis įgalina oro cirkuliaciją šaknims ir padeda išvengti perteklinės drėgmės. Vazonas atsparus šalčiui, tačiau žiemą geriau jį įnešti į patalpą. Dugne yra drenažo anga.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "30 cm"
+      },
+      {
+        "name": "Aukštis",
+        "value": "26 cm"
+      },
+      {
+        "name": "Talpa",
+        "value": "12 l"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Terakota"
+      }
+    ],
+    "stock": 44,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "garden-011",
+    "name": "Plastikinis vazonas Balkonui 40 cm",
+    "category": "garden",
+    "price_eur": 13.5,
+    "description": "Lengvas plastikinis vazonas balkonų dėžėms ir terasoms papuošti. Jis išlaiko drėgmę ilgiau nei molinis, todėl rečiau reikia laistyti. Vazono paviršius atsparus UV spinduliams ir nesikeičia spalva. Ant dugno yra kelios drenažo skylės.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "40 cm"
+      },
+      {
+        "name": "Aukštis",
+        "value": "35 cm"
+      },
+      {
+        "name": "Talpa",
+        "value": "22 l"
+      },
+      {
+        "name": "Svoris",
+        "value": "1,1 kg"
+      }
+    ],
+    "stock": 90,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "garden-012",
+    "name": "Saulės šviestuvas Kaištinis",
+    "category": "garden",
+    "price_eur": 9.9,
+    "description": "Saulės energija maitinamas lauko šviestuvas, įkišamas į žemę takams ir gėlynams apšviesti. Jis įsikrauna dieną ir šviečia automatiškai su sutemomis. Korpusas pagamintas iš atsparios plastikinės medžiagos ir yra vandeniui atsparus. Nereikia jokių laidų ar baterijų keitimo.",
+    "specs": [
+      {
+        "name": "Šviesos srautas",
+        "value": "80 lm"
+      },
+      {
+        "name": "Veikimo laikas",
+        "value": "8 val."
+      },
+      {
+        "name": "Apsaugos klasė",
+        "value": "IP44"
+      },
+      {
+        "name": "Aukštis",
+        "value": "38 cm"
+      }
+    ],
+    "stock": 110,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "insulation-001",
+    "name": "Termoizol Akmens vata Ritinys 100 mm",
+    "category": "insulation",
+    "price_eur": 38.9,
+    "description": "Akmens vatos ritinys skirtas sienų, perdangų ir stogo šiltinimui gyvenamuosiuose ir ūkio pastatuose. Medžiaga pasižymi puikiomis šilumos izoliacijos savybėmis ir yra nedegi, atitinka A1 degumo klasę. Ji lengvai pjaunama ir tinkamai prigludusi prie konstrukcijų, todėl nesudaro šilumos tiltelių. Ritinys nepraleidžia garso, todėl tinka ir triukšmo mažinimui.",
+    "specs": [
+      {
+        "name": "Storis",
+        "value": "100 mm"
+      },
+      {
+        "name": "Plotis",
+        "value": "1200 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "5 m"
+      },
+      {
+        "name": "Šilumos laidumas",
+        "value": "0,035 W/mK"
+      },
+      {
+        "name": "Degumo klasė",
+        "value": "A1"
+      }
+    ],
+    "stock": 85,
+    "coverage_m2_per_unit": 6
+  },
+  {
+    "id": "insulation-002",
+    "name": "Termoizol Akmens vata Ritinys 150 mm",
+    "category": "insulation",
+    "price_eur": 52.4,
+    "description": "Storesnis akmens vatos ritinys, skirtas padidinti šilumos izoliaciją šaltuose stoguose ir sienose. Medžiaga yra elastinga, todėl gerai prisitaiko prie tarpų tarp sijų ir statramsčių. Ji nedega ir nesudaro drėgmės kaupimosi problemų, kai naudojama kartu su garo izoliacija. Tinka tiek naujiems statiniams, tiek renovacijai.",
+    "specs": [
+      {
+        "name": "Storis",
+        "value": "150 mm"
+      },
+      {
+        "name": "Plotis",
+        "value": "600 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "4,2 m"
+      },
+      {
+        "name": "Šilumos laidumas",
+        "value": "0,035 W/mK"
+      },
+      {
+        "name": "Tankis",
+        "value": "35 kg/m³"
+      }
+    ],
+    "stock": 40,
+    "coverage_m2_per_unit": 2.52
+  },
+  {
+    "id": "insulation-003",
+    "name": "Acoustic Akmens vata Plokštė Garso 50 mm",
+    "category": "insulation",
+    "price_eur": 24.75,
+    "description": "Garso izoliacijos plokštė iš akmens vatos, skirta mažinti triukšmą tarp kambarių, grindų ir pertvarų. Ji puikiai sugeria garsą ir mažina aidą, todėl tinka studijoms, biurams ir daugiabučių butams. Plokštė yra lengvai montuojama tarp profilių ar sijų. Medžiaga yra nedegi ir atspari drėgmei.",
+    "specs": [
+      {
+        "name": "Storis",
+        "value": "50 mm"
+      },
+      {
+        "name": "Plotis",
+        "value": "600 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "1200 mm"
+      },
+      {
+        "name": "Tankis",
+        "value": "45 kg/m³"
+      },
+      {
+        "name": "Garso sugerties koeficientas",
+        "value": "0,95"
+      }
+    ],
+    "stock": 60,
+    "coverage_m2_per_unit": 0.72
+  },
+  {
+    "id": "insulation-004",
+    "name": "Termoizol EPS Plokštė Grafitinė 100 mm",
+    "category": "insulation",
+    "price_eur": 46.8,
+    "description": "Grafitu modifikuotos putplastikio plokštės skirtos fasadų šiltinimui išorėje pastato. Grafito priedas žymiai sumažina šilumos laidumą, todėl sienos išlieka šiltesnės su plonesniu sluoksniu. Plokštės yra lengvos, lengvai pjaunamos ir patogios montuoti su klijais. Tinka naudoti ant betono ir mūro sienų.",
+    "specs": [
+      {
+        "name": "Storis",
+        "value": "100 mm"
+      },
+      {
+        "name": "Matmenys",
+        "value": "1200 x 600 mm"
+      },
+      {
+        "name": "Šilumos laidumas",
+        "value": "0,031 W/mK"
+      },
+      {
+        "name": "Tankis",
+        "value": "20 kg/m³"
+      },
+      {
+        "name": "Vandens garų pralaidumas",
+        "value": "40 μ"
+      }
+    ],
+    "stock": 120,
+    "coverage_m2_per_unit": 0.72
+  },
+  {
+    "id": "insulation-005",
+    "name": "Termoizol EPS Plokštė Balta 50 mm",
+    "category": "insulation",
+    "price_eur": 14.9,
+    "description": "Baltos putplastikio plokštės skirtos grindų, cokolių ir sienų šiltinimui. Jos pasižymi stabiliu geometrija ir tolygiu paviršiumi, todėl lengvai klojamos. Plokštė atspari drėgmei ir neprarastų savybių esant dideliam apkrovimui. Ji ekonomiškas pasirinkimas daugeliui šiltinimo darbų.",
+    "specs": [
+      {
+        "name": "Storis",
+        "value": "50 mm"
+      },
+      {
+        "name": "Matmenys",
+        "value": "1000 x 500 mm"
+      },
+      {
+        "name": "Šilumos laidumas",
+        "value": "0,038 W/mK"
+      },
+      {
+        "name": "Tankis",
+        "value": "15 kg/m³"
+      },
+      {
+        "name": "Gniuždymo stiprumas",
+        "value": "100 kPa"
+      }
+    ],
+    "stock": 150,
+    "coverage_m2_per_unit": 0.5
+  },
+  {
+    "id": "insulation-006",
+    "name": "Izoplast XPS Plokštė Ekstruzinė 60 mm",
+    "category": "insulation",
+    "price_eur": 39.6,
+    "description": "Ekstruzinio polistirolo plokštė su uždarąja ląstelių struktūra, skirta cokolių, pamatų ir grindų šiltinimui. Medžiaga beveik nesugeria vandens, todėl puikiai tinka drėgnoms aplinkoms ir žemei prisilietusioms konstrukcijoms. Plokštė pasižymi dideliu stiprumu ir atsparumu gniuždymui. Ji išlaiko šilumines savybes ilgai.",
+    "specs": [
+      {
+        "name": "Storis",
+        "value": "60 mm"
+      },
+      {
+        "name": "Matmenys",
+        "value": "1250 x 600 mm"
+      },
+      {
+        "name": "Šilumos laidumas",
+        "value": "0,032 W/mK"
+      },
+      {
+        "name": "Vandens sugertis",
+        "value": "0,4 % tūrio"
+      },
+      {
+        "name": "Gniuždymo stiprumas",
+        "value": "300 kPa"
+      }
+    ],
+    "stock": 55,
+    "coverage_m2_per_unit": 0.75
+  },
+  {
+    "id": "insulation-007",
+    "name": "Izoplast XPS Plokštė Grindims 30 mm",
+    "category": "insulation",
+    "price_eur": 18.3,
+    "description": "Plona ekstruzinio polistirolo plokštė, skirta šiltinti betoninėms grindims po plovimu. Ji turi didelį gniuždymo stiprumą, todėl gali atlaikyti vaikščiojimą ir baldų svorį. Plokštės kraštai yra lygūs, o sujungimai tvirti. Tinka naudoti po grindų danga šildymo sistemoms.",
+    "specs": [
+      {
+        "name": "Storis",
+        "value": "30 mm"
+      },
+      {
+        "name": "Matmenys",
+        "value": "1200 x 600 mm"
+      },
+      {
+        "name": "Šilumos laidumas",
+        "value": "0,034 W/mK"
+      },
+      {
+        "name": "Gniuždymo stiprumas",
+        "value": "500 kPa"
+      },
+      {
+        "name": "Svoris",
+        "value": "1,2 kg/m²"
+      }
+    ],
+    "stock": 0,
+    "coverage_m2_per_unit": 0.72
+  },
+  {
+    "id": "insulation-008",
+    "name": "Garo Izoliacinė Plėvelė Polietileninė 200 μm",
+    "category": "insulation",
+    "price_eur": 32.5,
+    "description": "Polietileninė garo izoliacinė plėvelė skirta apsaugoti šiltinimo sluoksnį nuo drėgmės iš patalpos pusės. Ji sulaiko garus, neleisdama jiems patekti į konstrukciją ir kondensuotis. Plėvelė yra tvirta ir atspari plyšimui montuojant. Naudojama sienose, lubose ir stoguose.",
+    "specs": [
+      {
+        "name": "Storis",
+        "value": "200 μm"
+      },
+      {
+        "name": "Plotis",
+        "value": "3 m"
+      },
+      {
+        "name": "Ilgis",
+        "value": "50 m"
+      },
+      {
+        "name": "Garų pralaidumas",
+        "value": "0,1 g/m²·d"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Polietilenas"
+      }
+    ],
+    "stock": 70,
+    "coverage_m2_per_unit": 150
+  },
+  {
+    "id": "insulation-009",
+    "name": "Stogo Hidroizoliacinė Plėvelė Difuzinė 140 g",
+    "category": "insulation",
+    "price_eur": 44.9,
+    "description": "Difuzinė hidroizoliacinė plėvelė, skirta stogo konstrukcijų apsaugai nuo lietaus ir vėjo, leidžiant garams pasišalinti. Ji apsaugo šiltinimo medžiagą nuo sudrėkimo iš išorės. Plėvelė yra atspari ultravioletiniams spinduliams trumpą laiką. Montuojama ant krokvių prieš įrengiant stogo dangą.",
+    "specs": [
+      {
+        "name": "Svoris",
+        "value": "140 g/m²"
+      },
+      {
+        "name": "Plotis",
+        "value": "1,5 m"
+      },
+      {
+        "name": "Ilgis",
+        "value": "50 m"
+      },
+      {
+        "name": "Vandens nepralaidumas",
+        "value": "1200 mm"
+      },
+      {
+        "name": "Garų pralaidumas",
+        "value": "800 g/m²·d"
+      }
+    ],
+    "stock": 3,
+    "coverage_m2_per_unit": 75
+  },
+  {
+    "id": "insulation-010",
+    "name": "Poliuretano Putos Montavimo Pistoletui 750 ml",
+    "category": "insulation",
+    "price_eur": 11.2,
+    "description": "Vienkomponentės poliuretano putos, skirtos tarpams, plyšiams ir angoms užpildyti langų ir durų montavimo metu. Jos išsiplečia ir sukietėja, sudarydamos tvirtą ir šiltą sandarinimo sluoksnį. Putos gerai sukimba su mediena, betonu, mūru ir plastiku. Naudojamos tik vidiniam ar išoriniam sandarinimui pagal instrukciją.",
+    "specs": [
+      {
+        "name": "Talpa",
+        "value": "750 ml"
+      },
+      {
+        "name": "Išeiga",
+        "value": "40 l"
+      },
+      {
+        "name": "Šilumos laidumas",
+        "value": "0,035 W/mK"
+      },
+      {
+        "name": "Atsparumas temperatūrai",
+        "value": "-40 °C iki +90 °C"
+      },
+      {
+        "name": "Išsiplėtimas",
+        "value": "2 kartus"
+      }
+    ],
+    "stock": 200,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "insulation-011",
+    "name": "Poliuretano Putos Purškiamos Uždaros Ląstelės 1 kg",
+    "category": "insulation",
+    "price_eur": 89,
+    "description": "Dviejų komponentų purškiamos poliuretano putos, skirtos sandarinti ir šiltinti pastatų sienas, stogus ir rūsius. Putos sudaro uždarų ląstelių struktūrą, kuri neleidžia pratekėti vandeniui ir orui. Jos purškiamos tiesiai ant paviršiaus ir greitai sukietėja. Reikalinga apsauginė įranga ir gera vėdinimo sistema.",
+    "specs": [
+      {
+        "name": "Talpa",
+        "value": "1 kg"
+      },
+      {
+        "name": "Sąnaudos",
+        "value": "0,5 m²/kg esant 50 mm"
+      },
+      {
+        "name": "Šilumos laidumas",
+        "value": "0,024 W/mK"
+      },
+      {
+        "name": "Tankis",
+        "value": "35 kg/m³"
+      },
+      {
+        "name": "Degumo klasė",
+        "value": "B2"
+      }
+    ],
+    "stock": 18,
+    "coverage_m2_per_unit": 0.5
+  },
+  {
+    "id": "insulation-012",
+    "name": "Poliuretano Putų Plokštė Stoginė 60 mm",
+    "category": "insulation",
+    "price_eur": 29.8,
+    "description": "Poliuretano putų plokštė skirta plokščių ir šlaitinių stogų šiltinimui. Dėl mažo šilumos laidumo ji leidžia sumažinti šiltinimo sluoksnio storį. Plokštė turi lygius kraštus ir yra lengvai pjaunama. Ji tinka naudoti po hidroizoliacija ir stogo danga.",
+    "specs": [
+      {
+        "name": "Storis",
+        "value": "60 mm"
+      },
+      {
+        "name": "Matmenys",
+        "value": "1200 x 600 mm"
+      },
+      {
+        "name": "Šilumos laidumas",
+        "value": "0,023 W/mK"
+      },
+      {
+        "name": "Tankis",
+        "value": "32 kg/m³"
+      },
+      {
+        "name": "Gniuždymo stiprumas",
+        "value": "150 kPa"
+      }
+    ],
+    "stock": 44,
+    "coverage_m2_per_unit": 0.72
+  },
+  {
+    "id": "fasteners-001",
+    "name": "Medinių varžtų Tvirta 4x50 mm",
+    "category": "fasteners",
+    "price_eur": 4.49,
+    "description": "Medinių varžtų rinkinys skirtas medienos ir medžiagų iš medienos jungimui baldų surinkimo ir statybos darbuose. Varžtai turi giliai įpjautą sriegį, kuris leidžia tvirtai įsukti juos į kietą ir minkštą medieną be įtrūkimų. Cinkuotas paviršius apsaugo nuo korozijos net drėgnose patalpose.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "4 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "50 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Cinkuotas plienas"
+      },
+      {
+        "name": "Kiekis pakuotėje",
+        "value": "200 vnt."
+      }
+    ],
+    "stock": 120,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "fasteners-002",
+    "name": "Medinių varžtų Ąžuolas 5x80 mm",
+    "category": "fasteners",
+    "price_eur": 6.9,
+    "description": "Ilgi medinių varžtų su plokščia galvute naudojimui sunkesnėms konstrukcijoms, pavyzdžiui, terasų lentoms ar sijoms tvirtinti. Varžtai turi išilginį sriegį, todėl jie įsisuka lengvai ir nenuslysta. Galvutės forma leidžia paslėpti varžtą po mediena.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "5 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "80 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Fosfatuotas plienas"
+      },
+      {
+        "name": "Kiekis pakuotėje",
+        "value": "100 vnt."
+      }
+    ],
+    "stock": 85,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "fasteners-003",
+    "name": "Gipso kartono varžtai Sienų 3,5x25 mm",
+    "category": "fasteners",
+    "price_eur": 3.2,
+    "description": "Gipso kartono varžtai skirti plokštėms tvirtinti prie metalinio ar medinio karkaso. Smailus galiukas leidžia be išankstinio gręžimo įsukti varžtą į profilį. Fosfatuotas paviršius užtikrina geresnį sukibimą ir apsaugą nuo rūdijimo.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "3,5 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "25 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Fosfatuotas plienas"
+      },
+      {
+        "name": "Kiekis pakuotėje",
+        "value": "500 vnt."
+      }
+    ],
+    "stock": 200,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "fasteners-004",
+    "name": "Gipso kartono varžtai Sienų 3,9x55 mm",
+    "category": "fasteners",
+    "price_eur": 4.1,
+    "description": "Ilgesni gipso kartono varžtai naudojami dvigubo sluoksnio plokščių montavimui ir sienų apdailai. Varžtų galvutė turi gilų lizdą, todėl nesugadina kartono paviršiaus. Tinka tiek sausoms, tiek vidutinio drėgnumo patalpoms.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "3,9 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "55 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Fosfatuotas plienas"
+      },
+      {
+        "name": "Kiekis pakuotėje",
+        "value": "250 vnt."
+      }
+    ],
+    "stock": 64,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "fasteners-005",
+    "name": "Sienų kaiščiai Plasta 6x40 mm",
+    "category": "fasteners",
+    "price_eur": 2.35,
+    "description": "Plastikiniai sienų kaiščiai skirti kabinti paveikslams, lentynoms ir nedideliems šviestuvams betoninėse ar plytų sienose. Kaištis išsiplečia montavimo metu ir tvirtai laiko varžtą. Medžiaga atspari drėgmei ir nesuyra laikui bėgant.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "6 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "40 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Polipropilenas"
+      },
+      {
+        "name": "Kiekis pakuotėje",
+        "value": "100 vnt."
+      }
+    ],
+    "stock": 150,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "fasteners-006",
+    "name": "Sienų kaiščiai Plasta 8x60 mm",
+    "category": "fasteners",
+    "price_eur": 3.75,
+    "description": "Stiprūs sienų kaiščiai skirti sunkesniems daiktams, pavyzdžiui, kabinetams ar veidrodžiams, tvirtinti prie mūro. Ilgas kaištis įsiremia giliau į sieną ir užtikrina didesnį laikomąją galią. Kaiščiai tinka naudoti kartu su plieniniais varžtais.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "8 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "60 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Polipropilenas"
+      },
+      {
+        "name": "Kiekis pakuotėje",
+        "value": "50 vnt."
+      }
+    ],
+    "stock": 0,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "fasteners-007",
+    "name": "Nagliai Kalvis 50 mm",
+    "category": "fasteners",
+    "price_eur": 5.6,
+    "description": "Bendrieji nagliai skirti medienos konstrukcijų ir pagalbinių detalių kalimui. Jų kotas yra lygus, todėl jie gerai įsmiginami ir laikosi tvirtai. Galvutė plati, kad nagliai nesmuktų į medieną.",
+    "specs": [
+      {
+        "name": "Ilgis",
+        "value": "50 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Plienas"
+      },
+      {
+        "name": "Svoris",
+        "value": "500 g"
+      },
+      {
+        "name": "Galvutės tipas",
+        "value": "Plati apvali"
+      }
+    ],
+    "stock": 40,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "fasteners-008",
+    "name": "Vinys Kalvis 100 mm",
+    "category": "fasteners",
+    "price_eur": 7.4,
+    "description": "Ilgos vinys naudojamos sijų, rąstų ir sunkių medinių elementų sujungimui. Viniai turi stiprų kotą, kuris atsparus lenkimui smūgių metu. Pakuotė patogi didesniems darbams ir sandėliavimui.",
+    "specs": [
+      {
+        "name": "Ilgis",
+        "value": "100 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Plienas"
+      },
+      {
+        "name": "Svoris",
+        "value": "1 kg"
+      },
+      {
+        "name": "Skersmuo",
+        "value": "4 mm"
+      }
+    ],
+    "stock": 55,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "fasteners-009",
+    "name": "Stiprybė inkaras M10x100 mm",
+    "category": "fasteners",
+    "price_eur": 2.9,
+    "description": "Plieniniai inkarai skirti sunkiems įrenginiams ir konstrukcijoms pritvirtinti prie betono. Inkaro išsiplėtimas montavimo metu užtikrina didelę laikomąją galią. Cinkuotas paviršius saugo nuo drėgmės ir korozijos lauko sąlygomis.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "10 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "100 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Cinkuotas plienas"
+      },
+      {
+        "name": "Gręžinio skersmuo",
+        "value": "10 mm"
+      }
+    ],
+    "stock": 30,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "fasteners-010",
+    "name": "Sparnas ertmėms 6x52 mm",
+    "category": "fasteners",
+    "price_eur": 3.45,
+    "description": "Sparnuoti kaiščiai skirti tvirtinti į ertmines sienas, pavyzdžiui, gipso kartoną ar plyteles. Sparnai po montavimo prisiglaudžia prie vidinio paviršiaus ir laiko apkrovą. Tinka lengviems ir vidutinio svorio daiktams kabinti.",
+    "specs": [
+      {
+        "name": "Skersmuo",
+        "value": "6 mm"
+      },
+      {
+        "name": "Ilgis",
+        "value": "52 mm"
+      },
+      {
+        "name": "Medžiaga",
+        "value": "Nailonas"
+      },
+      {
+        "name": "Kiekis pakuotėje",
+        "value": "20 vnt."
+      }
+    ],
+    "stock": 95,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "fasteners-011",
+    "name": "Montavimo klijai Lipnus 310 ml",
+    "category": "fasteners",
+    "price_eur": 5.99,
+    "description": "Vienkomponentiniai montavimo klijai skirti medienos, plastiko ir plytelių lipdymui prie sienų bei lubų. Klijai greitai įsitvirtina ir gali būti dažomi po kietėjimo. Tiekiami kartuše, kuri patogi naudoti pistoletu.",
+    "specs": [
+      {
+        "name": "Talpa",
+        "value": "310 ml"
+      },
+      {
+        "name": "Tipas",
+        "value": "Akrilinis"
+      },
+      {
+        "name": "Spalva",
+        "value": "Balta"
+      },
+      {
+        "name": "Sukibimo laikas",
+        "value": "15 min"
+      }
+    ],
+    "stock": 110,
+    "coverage_m2_per_unit": null
+  },
+  {
+    "id": "fasteners-012",
+    "name": "Montavimo klijai Lipnus 380 g",
+    "category": "fasteners",
+    "price_eur": 8.75,
+    "description": "Hibridiniai montavimo klijai, skirti stiprioms sujungimo jungtims tarp mineralinių ir medinių paviršių. Jie tinka naudoti tiek viduje, tiek lauke, nes atsparūs drėgmei ir temperatūros pokyčiams. Klijai nesitraukia kietėdami ir nesukelia dėmių.",
+    "specs": [
+      {
+        "name": "Talpa",
+        "value": "380 g"
+      },
+      {
+        "name": "Tipas",
+        "value": "Hibridinis polimeras"
+      },
+      {
+        "name": "Spalva",
+        "value": "Pilka"
+      },
+      {
+        "name": "Temperatūros riba",
+        "value": "-40 °C iki +90 °C"
+      }
+    ],
+    "stock": 48,
+    "coverage_m2_per_unit": null
+  }
+]
