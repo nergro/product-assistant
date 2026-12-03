@@ -7,6 +7,9 @@ const envSchema = z.object({
   ANTHROPIC_API_KEY: z.string().min(1, "Set ANTHROPIC_API_KEY in .env"),
   CHEAP_MODEL: z.string().min(1),
   MAIN_MODEL: z.string().min(1),
+  DATABASE_URL: z.url(),
+  OLLAMA_URL: z.url(),
+  EMBEDDING_MODEL: z.string().min(1),
 });
 
 export const env = envSchema.parse(process.env);

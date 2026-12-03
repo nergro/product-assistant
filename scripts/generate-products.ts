@@ -4,23 +4,18 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { z } from "zod";
 import { models } from "../src/config";
 import { callStructured } from "../src/llm";
-import { CATEGORIES, CATEGORY_LABELS_LT, productDraftSchema, type Category, type Product } from "../src/product";
+import {
+  CATEGORIES,
+  CATEGORY_CONTENTS,
+  CATEGORY_LABELS_LT,
+  productDraftSchema,
+  type Category,
+  type Product,
+} from "../src/product";
 
 const TOTAL_PRODUCTS = 100;
 const OUTPUT_FILE = "data/products.json";
 const EXTRA_PER_BATCH = 3;
-
-// What each category should contain, so the catalogue covers the questions we'll ask in evals.
-const CATEGORY_HINTS: Record<Category, string> = {
-  paint: "interior and exterior wall paint, primers, wood stains and terrace oils, varnish, metal paint, ceiling paint",
-  tiles: "floor and wall tiles, tile adhesive, grout, waterproofing membrane for bathrooms, tile spacers",
-  tools: "drills, screwdrivers, paint rollers and brushes, tile cutters, spirit levels, trowels, measuring tapes",
-  plumbing: "taps, shower sets, pipes and fittings, siphons, sanitary silicone sealant, PTFE tape",
-  electrical: "cables, sockets, switches, LED bulbs, extension cords, circuit breakers, junction boxes",
-  garden: "garden hoses, lawn seed, fertiliser, garden tools, plant pots, garden lighting",
-  insulation: "mineral wool rolls, EPS/XPS boards, vapour barrier film, polyurethane foam, acoustic insulation",
-  fasteners: "wood screws, drywall screws, wall plugs, anchors, nails, construction adhesive",
-};
 
 const SYSTEM_PROMPT = `You create realistic catalogue data for a Lithuanian home-improvement store.
 Rules:
@@ -61,7 +56,7 @@ async function generateBatch(category: Category, count: number) {
           role: "user",
           content:
             `Generate ${count + EXTRA_PER_BATCH} products for category "${category}" (${CATEGORY_LABELS_LT[category]}).\n` +
-            `Include a mix of: ${CATEGORY_HINTS[category]}.`,
+            `Include a mix of: ${CATEGORY_CONTENTS[category]}.`,
         },
       ],
       output_config: { effort: "low" },

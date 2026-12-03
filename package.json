@@ -9,14 +9,19 @@
     "hello": "tsx --env-file=.env scripts/hello.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "generate": "tsx --env-file=.env scripts/generate-products.ts"
+    "generate": "tsx --env-file=.env scripts/generate-products.ts",
+    "extract": "tsx --env-file=.env scripts/extract.ts",
+    "ingest": "tsx --env-file=.env scripts/ingest.ts",
+    "search": "tsx --env-file=.env scripts/search.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",
+    "pg": "^8.23.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"

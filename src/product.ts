@@ -25,9 +25,24 @@ export const CATEGORY_LABELS_LT: Record<Category, string> = {
   fasteners: "Tvirtinimo detalės",
 };
 
+/**
+ * What belongs in each category. One shared definition: the generator uses it to decide what to create,
+ * the extractor uses it to pick a category – so both put e.g. sanitary silicone in the same place.
+ */
+export const CATEGORY_CONTENTS: Record<Category, string> = {
+  paint: "interior and exterior wall paint, primers, wood stains and terrace oils, varnish, metal paint, ceiling paint",
+  tiles: "floor and wall tiles, tile adhesive, grout, waterproofing membrane for bathrooms, tile spacers",
+  tools: "drills, screwdrivers, paint rollers and brushes, tile cutters, spirit levels, trowels, measuring tapes",
+  plumbing: "taps, shower sets, pipes and fittings, siphons, sanitary silicone sealant, PTFE tape",
+  electrical: "cables, sockets, switches, LED bulbs, extension cords, circuit breakers, junction boxes",
+  garden: "garden hoses, lawn seed, fertiliser, garden tools, plant pots, garden lighting",
+  insulation: "mineral wool rolls, EPS/XPS boards, vapour barrier film, polyurethane foam, acoustic insulation",
+  fasteners: "wood screws, drywall screws, wall plugs, anchors, nails, construction adhesive",
+};
+
 // Specs are a list of name/value pairs, not an object with free keys:
 // structured outputs require `additionalProperties: false`, so a free-form key-value map isn't allowed.
-const specSchema = z.object({
+export const specSchema = z.object({
   name: z.string().min(1),
   value: z.string().min(1),
 });
@@ -56,3 +71,18 @@ export const productSchema = productDraftSchema.extend({
 });
 
 export type Product = z.infer<typeof productSchema>;
+
+/**
+ * The text we embed for a product: everything that describes what it is and what it's for.
+ * Labelled lines in Lithuanian, so the embedding model sees the same language as the questions.
+ * Price, stock and id are left out on purpose: numbers and codes carry little meaning for an embedding model.
+ */
+export function buildContent(product: Product): string {
+  const specs = product.specs.map((spec) => `${spec.name}: ${spec.value}`).join("; ");
+  return [
+    `Prekė: ${product.name}`,
+    `Kategorija: ${CATEGORY_LABELS_LT[product.category]}`,
+    `Aprašymas: ${product.description}`,
+    `Savybės: ${specs}`,
+  ].join("\n");
+}
