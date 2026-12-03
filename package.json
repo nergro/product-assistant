@@ -12,7 +12,8 @@
     "generate": "tsx --env-file=.env scripts/generate-products.ts",
     "extract": "tsx --env-file=.env scripts/extract.ts",
     "ingest": "tsx --env-file=.env scripts/ingest.ts",
-    "search": "tsx --env-file=.env scripts/search.ts"
+    "search": "tsx --env-file=.env scripts/search.ts",
+    "ask": "tsx --env-file=.env scripts/ask.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",

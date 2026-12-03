@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildContent, type Product } from "./product";
+import { buildContent, formatForPrompt, type Product } from "./product";
 
 const product: Product = {
   id: "plumbing-011",
@@ -32,5 +32,25 @@ describe("buildContent", () => {
     expect(content).not.toContain("6.49");
     expect(content).not.toContain("42");
     expect(content).not.toContain("plumbing-011");
+  });
+});
+
+describe("formatForPrompt", () => {
+  it("wraps the content, price and stock in a tag with the product id", () => {
+    expect(formatForPrompt(product)).toBe(
+      [
+        '<product id="plumbing-011">',
+        buildContent(product),
+        "Kaina: 6.49 €",
+        "Sandėlyje: 42 vnt.",
+        "</product>",
+      ].join("\n"),
+    );
+  });
+
+  it("shows out-of-stock and coverage when present", () => {
+    const text = formatForPrompt({ ...product, stock: 0, coverage_m2_per_unit: 5 });
+    expect(text).toContain("Sandėlyje: nėra sandėlyje");
+    expect(text).toContain("Vienas vienetas padengia: 5 m²");
   });
 });

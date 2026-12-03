@@ -86,3 +86,20 @@ export function buildContent(product: Product): string {
     `Savybės: ${specs}`,
   ].join("\n");
 }
+
+/** Stock as a customer would read it. */
+export function stockLabel(stock: number): string {
+  return stock > 0 ? `${stock} vnt.` : "nėra sandėlyje";
+}
+
+/**
+ * A product as the model sees it in a prompt: the embedded text plus the facts a customer asks about
+ * (price, stock, coverage), wrapped in a tag that carries the id the model must cite.
+ */
+export function formatForPrompt(product: Product): string {
+  const lines = [buildContent(product), `Kaina: ${product.price_eur.toFixed(2)} €`, `Sandėlyje: ${stockLabel(product.stock)}`];
+  if (product.coverage_m2_per_unit !== null) {
+    lines.push(`Vienas vienetas padengia: ${product.coverage_m2_per_unit} m²`);
+  }
+  return `<product id="${product.id}">\n${lines.join("\n")}\n</product>`;
+}
